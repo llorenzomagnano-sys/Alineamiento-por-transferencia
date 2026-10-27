@@ -24,7 +24,7 @@ plt.rcParams.update(
 )
 
 
-def _firmar(fig, fuente="Fuente: Presupuesto Abierto (devengado, inciso 5.7 y 5.8)"):
+def _firmar(fig, fuente="Fuente: Presupuesto Abierto (devengado, inciso 5.7 y 5.8, sin transferencias obligatorias)"):
     fig.text(0.01, 0.01, f"{fuente} · Código y datos: {REPO_URL}", fontsize=12, color="#666")
 
 

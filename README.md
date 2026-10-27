@@ -5,7 +5,7 @@ Un análisis abierto y reproducible de las transferencias discrecionales a provi
 
 > Todos los gobiernos acusan al anterior de repartir "a dedo". Este repo no defiende a nadie: mide. Si no te gusta el resultado, el código está acá para que lo revises.
 
-**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/alineamiento-por-transferencia/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
+**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/Alineamiento-por-transferencia/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
 
 ## Qué mide
 
@@ -22,12 +22,25 @@ Este proyecto toma el **gasto devengado** de esas transferencias (inciso 5, part
 
 ## Resultados
 
-> ⏳ Pendiente de la primera corrida con datos reales. Los resultados quedan en `data/processed/` y los gráficos en `output/graficos/`.
+Datos 2016-2025, solo transferencias discrecionales (se excluye el 40% que Nación está obligada a pagar por ley, fallo o fórmula):
+
+| Comparando a cada provincia consigo misma | Premio por estar alineado con el presidente |
+|---|---|
+| **Modelo principal** | **+39%** de transferencias por habitante (IC 95%: +18% a +64%) |
+| Solo gobernadores del partido del presidente | +42% |
+| Sin Buenos Aires ni CABA | +31% |
+| Incluyendo transferencias obligatorias | +20% |
+| Premio extra en años electorales | +5% (no significativo) |
+
+Por gobierno (descriptivo, provincias alineadas vs. no alineadas, por habitante):
+**Macri 0,8x**, **Alberto 2,1x**, **Milei 1,6x** (Milei: solo 5 provincias aliadas, todas en 2025).
+
+Detalle en [`data/processed/`](data/processed/) y gráficos en [`output/graficos/`](output/graficos/).
 
 ## Cómo correrlo
 
 ```bash
-git clone https://github.com/llorenzomagnano-sys/alineamiento-por-transferencia.git
+git clone https://github.com/llorenzomagnano-sys/Alineamiento-por-transferencia.git
 cd alineamiento-por-transferencia
 pip install -e ".[dev]"
 

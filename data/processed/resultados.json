@@ -1,0 +1,150 @@
+{
+  "anios": [
+    2016,
+    2025
+  ],
+  "resumen": [
+    {
+      "presidencia": "macri",
+      "presidente": "Mauricio Macri",
+      "anios": "2016-2019",
+      "provincias_alineadas_promedio": 5.0,
+      "provincias_alineadas_alguna_vez": 5,
+      "participacion_transferencias_alineados": 0.49313002703065295,
+      "participacion_poblacion_alineados": 0.5383270271423574,
+      "per_capita_alineados": 0.0023420793395213355,
+      "per_capita_no_alineados": 0.002798091156148047,
+      "ratio_per_capita": 0.8370275337082035
+    },
+    {
+      "presidencia": "fernandez",
+      "presidente": "Alberto Fernández",
+      "anios": "2020-2023",
+      "provincias_alineadas_promedio": 15.0,
+      "provincias_alineadas_alguna_vez": 15,
+      "participacion_transferencias_alineados": 0.8017661049023377,
+      "participacion_poblacion_alineados": 0.6682926556188029,
+      "per_capita_alineados": 0.01980723047604613,
+      "per_capita_no_alineados": 0.009521564179852487,
+      "ratio_per_capita": 2.0802496419609278
+    },
+    {
+      "presidencia": "milei",
+      "presidente": "Javier Milei",
+      "anios": "2024-2025",
+      "provincias_alineadas_promedio": 2.5,
+      "provincias_alineadas_alguna_vez": 5,
+      "participacion_transferencias_alineados": 0.10370202906237747,
+      "participacion_poblacion_alineados": 0.08998964255972387,
+      "per_capita_alineados": 0.031169466429788805,
+      "per_capita_no_alineados": 0.019479306335050683,
+      "ratio_per_capita": 1.600132257980002
+    }
+  ],
+  "modelos": {
+    "principal": {
+      "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+      "variable": "alineado",
+      "coef": 0.330390729493803,
+      "premio_pct": 0.3915117269295718,
+      "ic95_pct": [
+        0.17959749536988068,
+        0.6414962678225773
+      ],
+      "p_valor": 8.876826046501058e-05,
+      "n": 240,
+      "provincias": 24
+    },
+    "solo_oficialistas": {
+      "formula": "log_pc ~ oficialista + C(provincia) + C(anio)",
+      "variable": "oficialista",
+      "coef": 0.35214014918613146,
+      "premio_pct": 0.42210781700599975,
+      "ic95_pct": [
+        0.16961156402815458,
+        0.7291130708595557
+      ],
+      "p_valor": 0.00041412864632780545,
+      "n": 240,
+      "provincias": 24
+    },
+    "sin_amba": {
+      "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+      "variable": "alineado",
+      "coef": 0.27287802444054937,
+      "premio_pct": 0.3137399908810452,
+      "ic95_pct": [
+        0.14126299829234723,
+        0.5122831163566886
+      ],
+      "p_valor": 0.0001446559826706065,
+      "n": 220,
+      "provincias": 22
+    },
+    "incluyendo_obligatorias": {
+      "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+      "variable": "alineado",
+      "coef": 0.18602624701948497,
+      "premio_pct": 0.20445387328703646,
+      "ic95_pct": [
+        0.0832368655185709,
+        0.3392353778336892
+      ],
+      "p_valor": 0.000587515225654222,
+      "n": 240,
+      "provincias": 24
+    },
+    "efecto_anio_electoral": {
+      "formula": "log_pc ~ alineado + alineado:anio_electoral + C(provincia) + C(anio)",
+      "variable": "alineado:anio_electoral",
+      "coef": 0.0534370177259085,
+      "premio_pct": 0.05489055026952139,
+      "ic95_pct": [
+        -0.0809433381484248,
+        0.21080029038258163
+      ],
+      "p_valor": 0.44737256560996563,
+      "n": 240,
+      "provincias": 24
+    },
+    "descriptivo_macri": {
+      "formula": "log_pc ~ alineado + C(anio)",
+      "variable": "alineado",
+      "coef": -0.40455050959383976,
+      "premio_pct": -0.33272332207527744,
+      "ic95_pct": [
+        -0.5361396640847458,
+        -0.04010295680120157
+      ],
+      "p_valor": 0.029214663549603854,
+      "n": 96,
+      "provincias": 24
+    },
+    "descriptivo_fernandez": {
+      "formula": "log_pc ~ alineado + C(anio)",
+      "variable": "alineado",
+      "coef": 0.7587411077081851,
+      "premio_pct": 1.1355860547148309,
+      "ic95_pct": [
+        0.28553445400871613,
+        2.547728948742384
+      ],
+      "p_valor": 0.0033910123057720835,
+      "n": 96,
+      "provincias": 24
+    },
+    "descriptivo_milei": {
+      "formula": "log_pc ~ alineado + C(anio)",
+      "variable": "alineado",
+      "coef": -0.25511216595617225,
+      "premio_pct": -0.22517041641435842,
+      "ic95_pct": [
+        -0.6940230909771299,
+        0.9621117342375178
+      ],
+      "p_valor": 0.5904753696432161,
+      "n": 48,
+      "provincias": 24
+    }
+  }
+}

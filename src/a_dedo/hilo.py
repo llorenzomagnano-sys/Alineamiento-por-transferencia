@@ -11,6 +11,10 @@ def _pct(x: float) -> str:
     return f"{x:+.0%}"
 
 
+def _veces(x: float) -> str:
+    return f"{x:.1f}".replace(".", ",") + "x"
+
+
 def _veredicto(m: dict) -> str:
     if m["p_valor"] < 0.05:
         return "estadísticamente significativo"
@@ -29,17 +33,23 @@ def generar(res: dict, destino=OUTPUT) -> str:
         f"Macri, Alberto y Milei.\n\nLos datos no perdonan a nadie 🧵"),
 
         ("Qué medí: las transferencias del presupuesto nacional a provincias y municipios "
-        "(inciso 5.7 y 5.8). NO incluye coparticipación, que es automática por ley.\n\n"
-        "Es la plata que el gobierno decide a quién darle."),
+        "(inciso 5.7 y 5.8).\n\n"
+        "Saqué la coparticipación y todo lo que Nación está obligada a pagar por ley, fallo o "
+        "fórmula (FONID, la cautelar de CABA, hospitales SAMIC).\n\n"
+        "Queda la plata que el gobierno decide a quién darle."),
     ]
     for r in res["resumen"]:
-        tweets.append(
+        texto = (
             f"{r['presidente']} ({r['anios']}):\n\n"
             f"Las provincias con gobernador alineado tenían el "
             f"{r['participacion_poblacion_alineados']:.0%} de la población y se llevaron el "
             f"{r['participacion_transferencias_alineados']:.0%} de las transferencias.\n\n"
-            f"Por habitante: {r['ratio_per_capita']:.1f}x lo que recibieron las opositoras."
+            f"Por habitante: {_veces(r['ratio_per_capita'])} lo que recibieron las no alineadas."
         )
+        if r["provincias_alineadas_promedio"] < 4:
+            texto += (f"\n\n⚠️ Ojo: muy pocas provincias alineadas "
+                      f"({r['provincias_alineadas_alguna_vez']} en total). Es una muestra chica.")
+        tweets.append(texto)
     tweets.append(
         f"Pero ojo: las provincias no son iguales (tamaño, pobreza, obras en curso).\n\n"
         f"Comparando a cada provincia consigo misma cuando está alineada vs. cuando no, "
@@ -55,9 +65,10 @@ def generar(res: dict, destino=OUTPUT) -> str:
     tweets.append(
         "Limitaciones (porque esto no es un panfleto):\n"
         "• \"Alineado\" es una definición, y bajo Milei es discutible\n"
-        "• Parte del gasto se registra como \"nacional\" sin provincia\n"
+        "• Qué es \"obligatorio\" también es una decisión: con todo incluido, el premio baja a "
+        f"{_pct(res['modelos']['incluyendo_obligatorias']['premio_pct'])}\n"
         "• Correlación ≠ prueba de favoritismo\n\n"
-        "No estás de acuerdo con la definición? Cambiala y corré el código."
+        "¿No estás de acuerdo con la definición? Cambiala y corré el código."
     )
     tweets.append(f"Todo el código, los datos y la metodología, abiertos:\n{REPO_URL}\n\nRT si te sirvió 🔁")
 
