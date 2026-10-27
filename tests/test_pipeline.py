@@ -26,9 +26,15 @@ def crudo_sintetico(alin: pd.DataFrame, premio: float, seed: int = 0) -> pd.Data
         monto = pob * 1000 * base[r.provincia] * shock[r.anio] * (1 + premio * r.alineado) * rng.lognormal(0, 0.1)
         for principal, share in ((7, 0.6), (8, 0.4)):
             filas.append({"ejercicio_presupuestario": r.anio, "principal_id": principal,
+                          "programa_desc": "Programa X", "jurisdiccion_desc": "Ministerio Y",
                           "ubicacion_geografica_id": codigo,
                           "ubicacion_geografica_desc": r.provincia.upper(),
                           "credito_devengado": monto * share})
+    # Programa obligatorio (fallo judicial): fuera del indicador principal.
+    filas.append({"ejercicio_presupuestario": 2016, "principal_id": 7, "ubicacion_geografica_id": 2,
+                  "programa_desc": "Cumplimiento de Medida Cautelar CSJN 1864/2022",
+                  "jurisdiccion_desc": "Obligaciones a Cargo del Tesoro",
+                  "ubicacion_geografica_desc": "Ciudad Autónoma de Buenos Aires", "credito_devengado": 5e11})
     # Gasto sin provincia: debe descartarse.
     filas.append({"ejercicio_presupuestario": 2016, "principal_id": 7, "ubicacion_geografica_id": 97,
                   "ubicacion_geografica_desc": "Nacional", "credito_devengado": 1e9})
@@ -69,6 +75,19 @@ def test_panel_descarta_lo_que_no_es_provincial(alin):
     assert panel.groupby("anio")["participacion"].sum().round(9).eq(1).all()
     cba_2016 = panel[(panel["provincia"] == "Córdoba") & (panel["anio"] == 2016)]["transferencias"].iloc[0]
     assert cba_2016 < 1e12  # la partida 5.1 no se coló
+    caba = panel[(panel["provincia"] == "Ciudad Autónoma de Buenos Aires") & (panel["anio"] == 2016)].iloc[0]
+    assert caba["transferencias_total"] - caba["transferencias"] == pytest.approx(5e11)
+
+
+def test_marcar_obligatorias():
+    df = pd.DataFrame({
+        "programa_desc": ["Fondo Nacional de Incentivo Docente", "Transferencias Varias",
+                          "Transferencias Varias", "Asistencia Financiera a Provincias y Municipios"],
+        "jurisdiccion_desc": ["Ministerio de Educación", "Ministerio de Salud",
+                              "Ministerio de Defensa", "Obligaciones a Cargo del Tesoro"],
+    })
+    marca = limpieza.marcar_obligatorias(df, limpieza.cargar_no_discrecionales())
+    assert marca.tolist() == [True, True, False, False]
 
 
 @pytest.mark.parametrize("premio", [0.0, 0.5])

@@ -1,6 +1,7 @@
 import json
 
 import pandas as pd
+import pytest
 from test_pipeline import crudo_sintetico
 
 from a_dedo import alineamiento, analisis, limpieza, mapa, votaciones
@@ -20,7 +21,7 @@ def test_por_provincia(tmp_path):
         "1,A,X,Córdoba,AFIRMATIVO\n"
         "1,B,Y,Córdoba,Negativo\n"
         "1,C,Y,Córdoba,AUSENTE\n"
-        "1,D,X,CABA,abstención\n",
+        "1,D,X,C.A.B.A.,abstención\n",
         encoding="utf-8",
     )
     votos = votaciones.leer_votos(tmp_path)
@@ -30,6 +31,13 @@ def test_por_provincia(tmp_path):
     assert res.loc["Córdoba", "pct_sintonia"] == 0.5
     assert res.loc["Córdoba", "ausente"] == 1
     assert pd.isna(res.loc["Ciudad Autónoma de Buenos Aires", "pct_sintonia"])
+
+
+def test_provincia_desconocida_frena(tmp_path):
+    (tmp_path / "v.csv").write_text("votacion_id,legislador,bloque,provincia,voto\n1,A,X,Atlantida,AFIRMATIVO\n",
+                                    encoding="utf-8")
+    with pytest.raises(ValueError, match="Atlantida"):
+        votaciones.leer_votos(tmp_path)
 
 
 def test_votaciones_clave_bien_formadas():

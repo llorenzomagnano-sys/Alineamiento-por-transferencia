@@ -10,6 +10,12 @@
   - **5.8** Ídem, para gastos de capital
 - **Provincia:** se toma de la ubicación geográfica del gasto. El gasto clasificado como *Nacional*, *Interprovincial* o *No clasificado* se descarta, y el pipeline informa qué porcentaje del total representa.
 
+### Transferencias obligatorias (excluidas del indicador principal)
+
+Dentro de 5.7 y 5.8 hay programas que el gobierno **está obligado a pagar**: por fallo judicial (la cautelar de la Corte por la coparticipación de CABA), por ley (FONID, Ley 27.606, Ley 27.260) o por una fórmula automática (Fondo Federal Solidario). Entre 2016 y 2025 representan el **40% del total**. Incluirlas mezclaría decisiones políticas con obligaciones: por ejemplo, CABA aparecería como muy favorecida bajo Milei solo por cumplir con la Corte.
+
+La lista y la justificación de cada exclusión están en [`programas_no_discrecionales.yaml`](data/reference/programas_no_discrecionales.yaml). Como robustez, el modelo también se estima **con todas las transferencias** (`incluyendo_obligatorias`).
+
 ### Qué queda afuera
 
 - **Coparticipación federal y leyes especiales:** son automáticas y no pasan por el inciso 5.
@@ -86,5 +92,7 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
 - [ ] Revisar el porcentaje del gasto "sin provincia" que informa el pipeline. Si es alto, mencionarlo en el hilo.
 - [ ] Confirmar los nombres de columnas de la API (`descarga.py`) con la documentación vigente de Presupuesto Abierto.
-- [ ] Completar los `id` de `votaciones_clave.yaml` y verificar la postura del gobierno en cada una.
+- [x] Completar los `id` de `votaciones_clave.yaml` (14 votaciones: Senado 2016-2025, Diputados 2016-2018).
+- [ ] Verificar la postura del gobierno en cada votación clave.
+- [ ] Verificar la exclusión de "Transferencias Varias" de Salud (hospitales SAMIC) contra el detalle por parcial.
 - [ ] Contrastar uno o dos totales con los informes de la DNAP (Dirección Nacional de Asuntos Provinciales).

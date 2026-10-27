@@ -51,8 +51,9 @@ def resumen_por_presidencia(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def _estimar(df: pd.DataFrame, formula: str, variable: str) -> dict:
-    datos = df[df["per_capita"] > 0].copy()
+def _estimar(df: pd.DataFrame, formula: str, variable: str, monto: str = "transferencias") -> dict:
+    datos = df.assign(per_capita=df[monto] / df["poblacion_censo_2022"])
+    datos = datos[datos["per_capita"] > 0].copy()
     datos["log_pc"] = np.log(datos["per_capita"])
     datos["alineado"] = datos["alineado"].astype(int)
     datos["oficialista"] = datos["oficialista"].astype(int)
@@ -87,6 +88,7 @@ def modelos(df: pd.DataFrame) -> dict:
             base.format(x="alineado"),
             "alineado",
         ),
+        "incluyendo_obligatorias": _estimar(df, base.format(x="alineado"), "alineado", "transferencias_total"),
         "efecto_anio_electoral": _estimar(
             df, base.format(x="alineado + alineado:anio_electoral"), "alineado:anio_electoral"
         ),

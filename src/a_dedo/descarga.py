@@ -26,6 +26,7 @@ COLUMNAS = [
     "credito_vigente",
     "credito_devengado",
 ]
+# Los montos de la API están expresados en millones de pesos corrientes.
 
 
 def _token() -> str:
@@ -57,7 +58,8 @@ def descargar_anio(anio: int, token: str, timeout: int = 300) -> pd.DataFrame:
     # La API puede responder JSON o CSV según la versión: soportamos ambos.
     if "json" in resp.headers.get("Content-Type", ""):
         return pd.DataFrame(resp.json())
-    return pd.read_csv(io.StringIO(resp.text))
+    # El CSV viene con BOM; utf-8-sig lo descarta.
+    return pd.read_csv(io.StringIO(resp.content.decode("utf-8-sig")))
 
 
 def descargar(anios: range = range(ANIO_INICIO, ANIO_FIN + 1)) -> None:

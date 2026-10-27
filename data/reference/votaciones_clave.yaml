@@ -4,76 +4,119 @@
 # explícita. Se excluyen las votaciones libres sin postura oficial (por ejemplo,
 # la IVE de 2018, en la que Macri habilitó el debate pero no fijó postura).
 #
-# `id` tiene que coincidir con la columna `votacion_id` de los CSV de
-# data/raw/votaciones/. Las votaciones sin id se ignoran hasta que se completen.
+# id: "S<n>" = acta del Senado (senado.gob.ar/votaciones/detalleActa/<n>)
+#     "D<n>" = acta de Diputados (datos.hcdn.gob.ar, acta_id <n>)
+# Los datos abiertos de Diputados solo llegan hasta 2018. Para 2020-2025 se
+# usa solo el Senado, porque votaciones.hcdn.gob.ar no es accesible de forma
+# automatizada.
 #
 # ausencia_favorece_gobierno: true en votaciones que necesitan mayoría
 # especial (por ejemplo, insistir sobre un veto requiere 2/3). Ahí ausentarse
 # o abstenerse ayuda al gobierno, y se cuenta como "en sintonía".
 #
-# ⚠️ VERIFICAR cada fila contra el acta oficial antes de publicar.
+# Para buscar más votaciones: a_dedo.descarga_votos.senado_actas(<año>).
+
+# --- Macri ---------------------------------------------------------------
+- presidencia: macri
+  titulo: Acuerdo con los holdouts (pago a bonistas)
+  fecha: 2016-03-16
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: D1843          # Exp. 01-PE-2016, en general: 165-86
 
 - presidencia: macri
   titulo: Acuerdo con los holdouts (pago a bonistas)
-  fecha: 2016-03
-  camara: Diputados
+  fecha: 2016-03-30
+  camara: Senado
   posicion_gobierno: afirmativo
-  id: null
+  id: S1             # CD 3/16, en general: 54-16
 
 - presidencia: macri
   titulo: Reforma previsional
-  fecha: 2017-12
+  fecha: 2017-11-29
+  camara: Senado
+  posicion_gobierno: afirmativo
+  id: S285           # en general: 43-23
+
+- presidencia: macri
+  titulo: Reforma previsional
+  fecha: 2017-12-19
   camara: Diputados
   posicion_gobierno: afirmativo
-  id: null
+  id: D3727          # Exp. 123-S-2017, en general: 127-117
 
 - presidencia: macri
   titulo: Presupuesto 2019
-  fecha: 2018-10
+  fecha: 2018-10-25
   camara: Diputados
   posicion_gobierno: afirmativo
-  id: null
+  id: D3832          # Exp. 16-JGM-2018, en general: 138-103
 
+- presidencia: macri
+  titulo: Presupuesto 2019
+  fecha: 2018-11-14
+  camara: Senado
+  posicion_gobierno: afirmativo
+  id: S392           # 45-24
+
+# --- Alberto Fernández ----------------------------------------------------
 - presidencia: fernandez
   titulo: Aporte solidario de las grandes fortunas
-  fecha: 2020-11
-  camara: Diputados
+  fecha: 2020-12-04
+  camara: Senado
   posicion_gobierno: afirmativo
-  id: null
+  id: S1257          # 42-26
 
 - presidencia: fernandez
   titulo: Acuerdo con el FMI
-  fecha: 2022-03
-  camara: Diputados
+  fecha: 2022-03-17
+  camara: Senado
   posicion_gobierno: afirmativo
-  id: null
+  id: S1358          # 56-13
 
 - presidencia: fernandez
   titulo: Presupuesto 2023
-  fecha: 2022-10
-  camara: Diputados
-  posicion_gobierno: afirmativo
-  id: null
-
-- presidencia: milei
-  titulo: Ley Bases (votación en general)
-  fecha: 2024-06
+  fecha: 2022-11-16
   camara: Senado
   posicion_gobierno: afirmativo
-  id: null
+  id: S2401          # 37-0 con 35 ausentes: la oposición se retiró del recinto
+
+# --- Milei ----------------------------------------------------------------
+- presidencia: milei
+  titulo: Ley Bases (en general)
+  fecha: 2024-06-12
+  camara: Senado
+  posicion_gobierno: afirmativo
+  id: S2445          # 36-36, desempató la vicepresidenta
 
 - presidencia: milei
-  titulo: Insistencia sobre el veto a la movilidad jubilatoria
-  fecha: 2024-09
-  camara: Diputados
+  titulo: Insistencia sobre el veto a la emergencia en discapacidad
+  fecha: 2025-09-04
+  camara: Senado
   posicion_gobierno: negativo
   ausencia_favorece_gobierno: true
-  id: null
+  id: S2576          # 63-7
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)
+  fecha: 2025-09-18
+  camara: Senado
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: S2582          # 59-9. Impulsada por los gobernadores para quitarle discrecionalidad a los ATN
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto a la emergencia pediátrica (Garrahan)
+  fecha: 2025-10-02
+  camara: Senado
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: S2597          # 59-7
 
 - presidencia: milei
   titulo: Insistencia sobre el veto al financiamiento universitario
-  fecha: 2024-10
-  camara: Diputados
+  fecha: 2025-10-02
+  camara: Senado
   posicion_gobierno: negativo
   ausencia_favorece_gobierno: true
-  id: null
+  id: S2598          # 58-7

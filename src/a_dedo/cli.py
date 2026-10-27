@@ -1,8 +1,8 @@
-"""Línea de comandos: a-dedo {descargar,analizar,todo}."""
+"""Línea de comandos: a-dedo {descargar,votos,analizar,todo}."""
 
 import argparse
 
-from . import alineamiento, analisis, descarga, graficos, hilo, limpieza, mapa, votaciones
+from . import alineamiento, analisis, descarga, descarga_votos, graficos, hilo, limpieza, mapa, votaciones
 
 
 def analizar() -> None:
@@ -28,12 +28,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="a-dedo", description=__doc__)
     sub = parser.add_subparsers(dest="comando", required=True)
     sub.add_parser("descargar", help="Baja los datos de Presupuesto Abierto")
+    sub.add_parser("votos", help="Baja las votaciones clave del Senado y Diputados")
     sub.add_parser("analizar", help="Arma el panel, estima modelos, gráficos e hilo")
-    sub.add_parser("todo", help="descargar + analizar")
+    sub.add_parser("todo", help="descargar + votos + analizar")
     args = parser.parse_args()
 
     if args.comando in ("descargar", "todo"):
         descarga.descargar()
+    if args.comando in ("votos", "todo"):
+        descarga_votos.descargar()
     if args.comando in ("analizar", "todo"):
         analizar()
 

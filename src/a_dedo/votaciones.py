@@ -36,7 +36,11 @@ def leer_votos(carpeta=CARPETA) -> pd.DataFrame:
     if invalidos:
         raise ValueError(f"Votos no reconocidos: {invalidos}")
     tabla = provincias()
-    df["provincia"] = [mapear_provincia(p, None, tabla) for p in df["provincia"]]
+    original = df["provincia"]
+    df["provincia"] = [mapear_provincia(p, None, tabla) for p in original]
+    sin_mapear = set(original[df["provincia"].isna()])
+    if sin_mapear:
+        raise ValueError(f"Provincias no reconocidas en las votaciones: {sin_mapear}")
     return df
 
 

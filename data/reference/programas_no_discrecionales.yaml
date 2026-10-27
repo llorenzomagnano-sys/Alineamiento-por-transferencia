@@ -1,0 +1,38 @@
+# Programas de transferencias a provincias (inciso 5.7 y 5.8) que NO son
+# discrecionales: el gobierno está obligado a pagarlos por ley, por fallo
+# judicial o por una fórmula fija de reparto. Se excluyen del indicador
+# principal y se incluyen en la variante "todas las transferencias".
+#
+# Como presidencias.yaml, esto es una DECISIÓN METODOLÓGICA y está abierta a
+# discusión. Cada entrada se compara con `programa_desc` (y, si se indica, con
+# `jurisdiccion_desc`) como expresión regular, sin distinguir mayúsculas.
+#
+# Quedan ADENTRO a propósito, porque el monto o el destino depende de una
+# decisión política:
+#   - Asistencia Financiera a Provincias y Municipios (incluye los ATN)
+#   - Fondo de Fortalecimiento Fiscal de la Provincia de Buenos Aires: lo creó el
+#     Decreto 735/2020, no una ley, y beneficia a una sola provincia
+#   - Transferencias a cajas previsionales no transferidas: hay convenios, pero
+#     el monto y el momento de pago son negociables
+
+- programa: "Medida Cautelar CSJN"
+  motivo: Orden de la Corte Suprema (coparticipación de CABA). El Ejecutivo está obligado a pagar.
+
+- programa: "Ley N° ?27\\.606"
+  motivo: Ley 27.606, que fija la transferencia a CABA por los servicios de seguridad.
+
+- programa: "Incentivo Docente"
+  motivo: FONID (Ley 25.053). Se reparte por cantidad de docentes con una fórmula fija.
+
+- programa: "Fondo Federal Solidario"
+  motivo: Fondo sojero (Decreto 206/2009). Se reparte automáticamente con los porcentajes de la coparticipación.
+
+- programa: "Ley N[º°] ?27\\.260"
+  motivo: Acuerdo Nación-Provincias (Ley 27.260), devolución del 15% de la coparticipación con un cronograma fijo.
+
+- programa: "^Transferencias Varias$"
+  jurisdiccion: "Ministerio de Salud"
+  motivo: >-
+    Financiamiento de hospitales SAMIC con gestión compartida (Garrahan, El Cruce,
+    El Calafate). La plata va a los hospitales, no al gobierno provincial.
+    VERIFICAR contra el detalle por parcial o subparcial.
