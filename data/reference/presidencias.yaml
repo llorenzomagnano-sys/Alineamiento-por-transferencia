@@ -36,11 +36,13 @@ milei:
   # define solo por alianzas. Es el período MÁS discutible del análisis.
   oficialista: [LLA]
   aliados_extra:
-    # Alianzas electorales con LLA en las legislativas de 2025.
+    # Alianzas electorales con LLA en las legislativas de 2025 (cinco
+    # gobernadores, según la prensa del cierre de alianzas del 7/8/2025).
     - {provincia: Mendoza, anio_desde: 2025, anio_hasta: 2025}
     - {provincia: Chaco, anio_desde: 2025, anio_hasta: 2025}
     - {provincia: Entre Ríos, anio_desde: 2025, anio_hasta: 2025}
     - {provincia: Ciudad Autónoma de Buenos Aires, anio_desde: 2025, anio_hasta: 2025}
+    - {provincia: San Luis, anio_desde: 2025, anio_hasta: 2025}
 
 # Años con elecciones nacionales (para medir si la "lealtad" se paga más
 # antes de votar).

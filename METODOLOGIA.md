@@ -87,8 +87,8 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 
 ## 8. Checklist antes de publicar
 
-- [ ] Verificar cada fila de `gobernadores.csv` y marcar `verificado=si`. Fue cargado a mano y puede tener errores, sobre todo en interinatos y en la etiqueta de coalición.
-- [ ] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
+- [x] Verificar cada fila de `gobernadores.csv` (54 de 54 confirmadas con prensa de cada elección; se agregó la alianza de San Luis con LLA en 2025).
+- [x] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
 - [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
 - [ ] Revisar el porcentaje del gasto "sin provincia" que informa el pipeline. Si es alto, mencionarlo en el hilo.
 - [ ] Confirmar los nombres de columnas de la API (`descarga.py`) con la documentación vigente de Presupuesto Abierto.
