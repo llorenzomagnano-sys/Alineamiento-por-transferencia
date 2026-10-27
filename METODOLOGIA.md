@@ -90,8 +90,8 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - [x] Verificar cada fila de `gobernadores.csv` (54 de 54 confirmadas con prensa de cada elección; se agregó la alianza de San Luis con LLA en 2025).
 - [x] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
 - [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
-- [ ] Revisar el porcentaje del gasto "sin provincia" que informa el pipeline. Si es alto, mencionarlo en el hilo.
-- [ ] Confirmar los nombres de columnas de la API (`descarga.py`) con la documentación vigente de Presupuesto Abierto.
+- [x] Revisar el porcentaje del gasto "sin provincia": es menor al 1% en todos los años.
+- [x] Confirmar los nombres de columnas de la API contra la especificación oficial de `/api/v1/credito`.
 - [x] Completar los `id` de `votaciones_clave.yaml` (14 votaciones: Senado 2016-2025, Diputados 2016-2018).
 - [ ] Verificar la postura del gobierno en cada votación clave.
 - [ ] Verificar la exclusión de "Transferencias Varias" de Salud (hospitales SAMIC) contra el detalle por parcial.
