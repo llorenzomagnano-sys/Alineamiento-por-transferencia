@@ -1,0 +1,5157 @@
+{
+ "generado": "2026-10-27",
+ "modelo_principal": {
+  "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+  "variable": "alineado",
+  "coef": 0.330390729493803,
+  "premio_pct": 0.3915117269295718,
+  "ic95_pct": [
+   0.17959749536988068,
+   0.6414962678225773
+  ],
+  "p_valor": 8.876826046501058e-05,
+  "n": 240,
+  "provincias": 24
+ },
+ "presidencias": [
+  {
+   "clave": "macri",
+   "presidente": "Mauricio Macri",
+   "anios": "2016-2019",
+   "provincias": {
+    "Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "María Eugenia Vidal",
+       "partido": "PRO",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.009,
+     "participacion": 0.3848,
+     "participacion_poblacion": 0.3817,
+     "votos": {
+      "pct_sintonia": 0.619,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 38,
+        "negativo": 27,
+        "abstencion": 0,
+        "ausente": 5,
+        "pct_sintonia": 0.585
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 2,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 26,
+        "negativo": 39,
+        "abstencion": 0,
+        "ausente": 5,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 26,
+        "negativo": 40,
+        "abstencion": 1,
+        "ausente": 3,
+        "pct_sintonia": 0.394
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "Catamarca": {
+     "gobernadores": [
+      {
+       "nombre": "Lucía Corpacci",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.68,
+     "participacion": 0.0156,
+     "participacion_poblacion": 0.0094,
+     "votos": {
+      "pct_sintonia": 0.9,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.8
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.8
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.8
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Chaco": {
+     "gobernadores": [
+      {
+       "nombre": "Domingo Peppo",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.508,
+     "participacion": 0.0369,
+     "participacion_poblacion": 0.0246,
+     "votos": {
+      "pct_sintonia": 0.468,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.429
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 2,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.714
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Chubut": {
+     "gobernadores": [
+      {
+       "nombre": "Mario Das Neves",
+       "partido": "Chubut Somos Todos",
+       "alineado": false
+      },
+      {
+       "nombre": "Mariano Arcioni",
+       "partido": "Chubut Somos Todos",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.766,
+     "participacion": 0.0098,
+     "participacion_poblacion": 0.0129,
+     "votos": {
+      "pct_sintonia": 0.278,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 2,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Ciudad Autónoma de Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "Horacio Rodríguez Larreta",
+       "partido": "PRO",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.592,
+     "participacion": 0.0397,
+     "participacion_poblacion": 0.068,
+     "votos": {
+      "pct_sintonia": 0.702,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 17,
+        "negativo": 8,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.68
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 14,
+        "negativo": 11,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.56
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 16,
+        "negativo": 9,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.64
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "Corrientes": {
+     "gobernadores": [
+      {
+       "nombre": "Ricardo Colombi",
+       "partido": "UCR",
+       "alineado": true
+      },
+      {
+       "nombre": "Gustavo Valdés",
+       "partido": "UCR",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.871,
+     "participacion": 0.0232,
+     "participacion_poblacion": 0.0264,
+     "votos": {
+      "pct_sintonia": 0.536,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.714
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.429
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.571
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.5
+       }
+      ]
+     }
+    },
+    "Córdoba": {
+     "gobernadores": [
+      {
+       "nombre": "Juan Schiaretti",
+       "partido": "PJ (Unión por Córdoba)",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.914,
+     "participacion": 0.0767,
+     "participacion_poblacion": 0.0837,
+     "votos": {
+      "pct_sintonia": 0.906,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 15,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.833
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 14,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.778
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 14,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.824
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Entre Ríos": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Bordet",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.319,
+     "participacion": 0.041,
+     "participacion_poblacion": 0.0311,
+     "votos": {
+      "pct_sintonia": 0.833,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 5,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.444
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 7,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.778
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 7,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.778
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Formosa": {
+     "gobernadores": [
+      {
+       "nombre": "Gildo Insfrán",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.92,
+     "participacion": 0.0255,
+     "participacion_poblacion": 0.0132,
+     "votos": {
+      "pct_sintonia": 0.606,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Jujuy": {
+     "gobernadores": [
+      {
+       "nombre": "Gerardo Morales",
+       "partido": "UCR",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.114,
+     "participacion": 0.0195,
+     "participacion_poblacion": 0.0177,
+     "votos": {
+      "pct_sintonia": 0.756,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "La Pampa": {
+     "gobernadores": [
+      {
+       "nombre": "Carlos Verna",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.94,
+     "participacion": 0.0156,
+     "participacion_poblacion": 0.0079,
+     "votos": {
+      "pct_sintonia": 0.789,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 3,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "La Rioja": {
+     "gobernadores": [
+      {
+       "nombre": "Sergio Casas",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 3.998,
+     "participacion": 0.0334,
+     "participacion_poblacion": 0.0084,
+     "votos": {
+      "pct_sintonia": 0.739,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Mendoza": {
+     "gobernadores": [
+      {
+       "nombre": "Alfredo Cornejo",
+       "partido": "UCR",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.582,
+     "participacion": 0.0259,
+     "participacion_poblacion": 0.0445,
+     "votos": {
+      "pct_sintonia": 0.65,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 7,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.7
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "Misiones": {
+     "gobernadores": [
+      {
+       "nombre": "Hugo Passalacqua",
+       "partido": "Frente Renovador de la Concordia",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.936,
+     "participacion": 0.0259,
+     "participacion_poblacion": 0.0279,
+     "votos": {
+      "pct_sintonia": 0.905,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.714
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.857
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.857
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Neuquén": {
+     "gobernadores": [
+      {
+       "nombre": "Omar Gutiérrez",
+       "partido": "MPN",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 2.015,
+     "participacion": 0.0322,
+     "participacion_poblacion": 0.0158,
+     "votos": {
+      "pct_sintonia": 0.522,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "Río Negro": {
+     "gobernadores": [
+      {
+       "nombre": "Alberto Weretilneck",
+       "partido": "Juntos Somos Río Negro",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.781,
+     "participacion": 0.0128,
+     "participacion_poblacion": 0.0164,
+     "votos": {
+      "pct_sintonia": 0.378,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.2
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Salta": {
+     "gobernadores": [
+      {
+       "nombre": "Juan Manuel Urtubey",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.952,
+     "participacion": 0.03,
+     "participacion_poblacion": 0.0314,
+     "votos": {
+      "pct_sintonia": 0.857,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 6,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.857
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.714
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.571
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "San Juan": {
+     "gobernadores": [
+      {
+       "nombre": "Sergio Uñac",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.402,
+     "participacion": 0.0251,
+     "participacion_poblacion": 0.0179,
+     "votos": {
+      "pct_sintonia": 0.556,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 5,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.167
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "San Luis": {
+     "gobernadores": [
+      {
+       "nombre": "Alberto Rodríguez Saá",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.337,
+     "participacion": 0.004,
+     "participacion_poblacion": 0.0118,
+     "votos": {
+      "pct_sintonia": 0.456,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.2
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.2
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Santa Cruz": {
+     "gobernadores": [
+      {
+       "nombre": "Alicia Kirchner",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.699,
+     "participacion": 0.0124,
+     "participacion_poblacion": 0.0073,
+     "votos": {
+      "pct_sintonia": 0.439,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.6
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       }
+      ]
+     }
+    },
+    "Santa Fe": {
+     "gobernadores": [
+      {
+       "nombre": "Miguel Lifschitz",
+       "partido": "Partido Socialista",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.665,
+     "participacion": 0.0514,
+     "participacion_poblacion": 0.0772,
+     "votos": {
+      "pct_sintonia": 0.445,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 13,
+        "negativo": 5,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.722
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 9,
+        "negativo": 10,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.474
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 9,
+        "negativo": 10,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.474
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Santiago del Estero": {
+     "gobernadores": [
+      {
+       "nombre": "Claudia Ledesma Abdala",
+       "partido": "Frente Cívico por Santiago",
+       "alineado": false
+      },
+      {
+       "nombre": "Gerardo Zamora",
+       "partido": "Frente Cívico por Santiago",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.125,
+     "participacion": 0.0261,
+     "participacion_poblacion": 0.0231,
+     "votos": {
+      "pct_sintonia": 0.825,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 7,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 4,
+        "abstencion": 1,
+        "ausente": 1,
+        "pct_sintonia": 0.2
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 3,
+        "pct_sintonia": 0.75
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Tierra del Fuego": {
+     "gobernadores": [
+      {
+       "nombre": "Rosana Bertone",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 2.401,
+     "participacion": 0.0097,
+     "participacion_poblacion": 0.004,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.2
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.4
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Tucumán": {
+     "gobernadores": [
+      {
+       "nombre": "Juan Manzur",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.597,
+     "participacion": 0.0225,
+     "participacion_poblacion": 0.0377,
+     "votos": {
+      "pct_sintonia": 0.697,
+      "detalle": [
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-16",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 4,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.556
+       },
+       {
+        "titulo": "Acuerdo con los holdouts (pago a bonistas)",
+        "fecha": "2016-03-30",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-11-29",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Reforma previsional",
+        "fecha": "2017-12-19",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 5,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.625
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-10-25",
+        "camara": "Diputados",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 4,
+        "negativo": 2,
+        "abstencion": 3,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2019",
+        "fecha": "2018-11-14",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    }
+   },
+   "modelo": {
+    "formula": "log_pc ~ alineado + C(anio)",
+    "variable": "alineado",
+    "coef": -0.40455050959383976,
+    "premio_pct": -0.33272332207527744,
+    "ic95_pct": [
+     -0.5361396640847458,
+     -0.04010295680120157
+    ],
+    "p_valor": 0.029214663549603854,
+    "n": 96,
+    "provincias": 24
+   }
+  },
+  {
+   "clave": "fernandez",
+   "presidente": "Alberto Fernández",
+   "anios": "2020-2023",
+   "provincias": {
+    "Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "Axel Kicillof",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.221,
+     "participacion": 0.4602,
+     "participacion_poblacion": 0.3817,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Catamarca": {
+     "gobernadores": [
+      {
+       "nombre": "Raúl Jalil",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.687,
+     "participacion": 0.0144,
+     "participacion_poblacion": 0.0094,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Chaco": {
+     "gobernadores": [
+      {
+       "nombre": "Jorge Capitanich",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.595,
+     "participacion": 0.038,
+     "participacion_poblacion": 0.0246,
+     "votos": {
+      "pct_sintonia": 0.778,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Chubut": {
+     "gobernadores": [
+      {
+       "nombre": "Mariano Arcioni",
+       "partido": "Chubut Somos Todos",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.622,
+     "participacion": 0.0085,
+     "participacion_poblacion": 0.0129,
+     "votos": {
+      "pct_sintonia": 1.0,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Ciudad Autónoma de Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "Horacio Rodríguez Larreta",
+       "partido": "PRO",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.177,
+     "participacion": 0.0113,
+     "participacion_poblacion": 0.068,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Corrientes": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Valdés",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.72,
+     "participacion": 0.0177,
+     "participacion_poblacion": 0.0264,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Córdoba": {
+     "gobernadores": [
+      {
+       "nombre": "Juan Schiaretti",
+       "partido": "Hacemos por Córdoba",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.551,
+     "participacion": 0.0543,
+     "participacion_poblacion": 0.0837,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 3,
+        "pct_sintonia": null
+       }
+      ]
+     }
+    },
+    "Entre Ríos": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Bordet",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.137,
+     "participacion": 0.0376,
+     "participacion_poblacion": 0.0311,
+     "votos": {
+      "pct_sintonia": 0.778,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Formosa": {
+     "gobernadores": [
+      {
+       "nombre": "Gildo Insfrán",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.988,
+     "participacion": 0.0252,
+     "participacion_poblacion": 0.0132,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Jujuy": {
+     "gobernadores": [
+      {
+       "nombre": "Gerardo Morales",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.62,
+     "participacion": 0.0112,
+     "participacion_poblacion": 0.0177,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "La Pampa": {
+     "gobernadores": [
+      {
+       "nombre": "Sergio Ziliotto",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.848,
+     "participacion": 0.0142,
+     "participacion_poblacion": 0.0079,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "La Rioja": {
+     "gobernadores": [
+      {
+       "nombre": "Ricardo Quintela",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 5.439,
+     "participacion": 0.0447,
+     "participacion_poblacion": 0.0084,
+     "votos": {
+      "pct_sintonia": 0.778,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Mendoza": {
+     "gobernadores": [
+      {
+       "nombre": "Rodolfo Suárez",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.358,
+     "participacion": 0.0161,
+     "participacion_poblacion": 0.0445,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Misiones": {
+     "gobernadores": [
+      {
+       "nombre": "Oscar Herrera Ahuad",
+       "partido": "Frente Renovador de la Concordia",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.89,
+     "participacion": 0.0247,
+     "participacion_poblacion": 0.0279,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Neuquén": {
+     "gobernadores": [
+      {
+       "nombre": "Omar Gutiérrez",
+       "partido": "MPN",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 1.797,
+     "participacion": 0.0292,
+     "participacion_poblacion": 0.0158,
+     "votos": {
+      "pct_sintonia": 0.556,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 1,
+        "abstencion": 2,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Río Negro": {
+     "gobernadores": [
+      {
+       "nombre": "Arabela Carreras",
+       "partido": "Juntos Somos Río Negro",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.813,
+     "participacion": 0.0123,
+     "participacion_poblacion": 0.0164,
+     "votos": {
+      "pct_sintonia": 0.833,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Salta": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Sáenz",
+       "partido": "Gana Salta",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 4,
+     "indice": 0.703,
+     "participacion": 0.0215,
+     "participacion_poblacion": 0.0314,
+     "votos": {
+      "pct_sintonia": 0.778,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "San Juan": {
+     "gobernadores": [
+      {
+       "nombre": "Sergio Uñac",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.732,
+     "participacion": 0.0143,
+     "participacion_poblacion": 0.0179,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "San Luis": {
+     "gobernadores": [
+      {
+       "nombre": "Alberto Rodríguez Saá",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.911,
+     "participacion": 0.0095,
+     "participacion_poblacion": 0.0118,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Santa Cruz": {
+     "gobernadores": [
+      {
+       "nombre": "Alicia Kirchner",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.976,
+     "participacion": 0.0138,
+     "participacion_poblacion": 0.0073,
+     "votos": {
+      "pct_sintonia": 0.722,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Santa Fe": {
+     "gobernadores": [
+      {
+       "nombre": "Omar Perotti",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.626,
+     "participacion": 0.0523,
+     "participacion_poblacion": 0.0772,
+     "votos": {
+      "pct_sintonia": 0.889,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 2,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Santiago del Estero": {
+     "gobernadores": [
+      {
+       "nombre": "Gerardo Zamora",
+       "partido": "Frente Cívico por Santiago",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 1.18,
+     "participacion": 0.0249,
+     "participacion_poblacion": 0.0231,
+     "votos": {
+      "pct_sintonia": 1.0,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Tierra del Fuego": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Melella",
+       "partido": "FORJA",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 2.046,
+     "participacion": 0.0079,
+     "participacion_poblacion": 0.004,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    },
+    "Tucumán": {
+     "gobernadores": [
+      {
+       "nombre": "Juan Manzur",
+       "partido": "PJ",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 4,
+     "anios": 4,
+     "indice": 0.91,
+     "participacion": 0.0363,
+     "participacion_poblacion": 0.0377,
+     "votos": {
+      "pct_sintonia": 0.833,
+      "detalle": [
+       {
+        "titulo": "Aporte solidario de las grandes fortunas",
+        "fecha": "2020-12-04",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.5
+       },
+       {
+        "titulo": "Acuerdo con el FMI",
+        "fecha": "2022-03-17",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Presupuesto 2023",
+        "fecha": "2022-11-16",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 1.0
+       }
+      ]
+     }
+    }
+   },
+   "modelo": {
+    "formula": "log_pc ~ alineado + C(anio)",
+    "variable": "alineado",
+    "coef": 0.7587411077081851,
+    "premio_pct": 1.1355860547148309,
+    "ic95_pct": [
+     0.28553445400871613,
+     2.547728948742384
+    ],
+    "p_valor": 0.0033910123057720835,
+    "n": 96,
+    "provincias": 24
+   }
+  },
+  {
+   "clave": "milei",
+   "presidente": "Javier Milei",
+   "anios": "2024-2025",
+   "provincias": {
+    "Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "Axel Kicillof",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.703,
+     "participacion": 0.2792,
+     "participacion_poblacion": 0.3817,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Catamarca": {
+     "gobernadores": [
+      {
+       "nombre": "Raúl Jalil",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 2.502,
+     "participacion": 0.021,
+     "participacion_poblacion": 0.0094,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Chaco": {
+     "gobernadores": [
+      {
+       "nombre": "Leandro Zdero",
+       "partido": "UCR",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 1,
+     "anios": 2,
+     "indice": 3.284,
+     "participacion": 0.073,
+     "participacion_poblacion": 0.0246,
+     "votos": {
+      "pct_sintonia": 0.267,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Chubut": {
+     "gobernadores": [
+      {
+       "nombre": "Ignacio Torres",
+       "partido": "PRO",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.427,
+     "participacion": 0.0178,
+     "participacion_poblacion": 0.0129,
+     "votos": {
+      "pct_sintonia": 0.267,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Ciudad Autónoma de Buenos Aires": {
+     "gobernadores": [
+      {
+       "nombre": "Jorge Macri",
+       "partido": "PRO",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 1,
+     "anios": 2,
+     "indice": 0.262,
+     "participacion": 0.0193,
+     "participacion_poblacion": 0.068,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Corrientes": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Valdés",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.118,
+     "participacion": 0.0305,
+     "participacion_poblacion": 0.0264,
+     "votos": {
+      "pct_sintonia": 0.2,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Córdoba": {
+     "gobernadores": [
+      {
+       "nombre": "Martín Llaryora",
+       "partido": "Hacemos Unidos por Córdoba",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.708,
+     "participacion": 0.0553,
+     "participacion_poblacion": 0.0837,
+     "votos": {
+      "pct_sintonia": 0.533,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Entre Ríos": {
+     "gobernadores": [
+      {
+       "nombre": "Rogelio Frigerio",
+       "partido": "PRO",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 1,
+     "anios": 2,
+     "indice": 1.985,
+     "participacion": 0.065,
+     "participacion_poblacion": 0.0311,
+     "votos": {
+      "pct_sintonia": 0.4,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Formosa": {
+     "gobernadores": [
+      {
+       "nombre": "Gildo Insfrán",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.062,
+     "participacion": 0.0135,
+     "participacion_poblacion": 0.0132,
+     "votos": {
+      "pct_sintonia": 0.333,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Jujuy": {
+     "gobernadores": [
+      {
+       "nombre": "Carlos Sadir",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.541,
+     "participacion": 0.0284,
+     "participacion_poblacion": 0.0177,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "La Pampa": {
+     "gobernadores": [
+      {
+       "nombre": "Sergio Ziliotto",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.771,
+     "participacion": 0.0059,
+     "participacion_poblacion": 0.0079,
+     "votos": {
+      "pct_sintonia": 0.267,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "La Rioja": {
+     "gobernadores": [
+      {
+       "nombre": "Ricardo Quintela",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.454,
+     "participacion": 0.0116,
+     "participacion_poblacion": 0.0084,
+     "votos": {
+      "pct_sintonia": 0.333,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Mendoza": {
+     "gobernadores": [
+      {
+       "nombre": "Alfredo Cornejo",
+       "partido": "UCR",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 1,
+     "anios": 2,
+     "indice": 0.628,
+     "participacion": 0.0283,
+     "participacion_poblacion": 0.0445,
+     "votos": {
+      "pct_sintonia": 0.267,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 0,
+        "abstencion": 2,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Misiones": {
+     "gobernadores": [
+      {
+       "nombre": "Hugo Passalacqua",
+       "partido": "Frente Renovador de la Concordia",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.161,
+     "participacion": 0.0329,
+     "participacion_poblacion": 0.0279,
+     "votos": {
+      "pct_sintonia": 0.333,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 1.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Neuquén": {
+     "gobernadores": [
+      {
+       "nombre": "Rolando Figueroa",
+       "partido": "Comunidad",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 4.898,
+     "participacion": 0.0812,
+     "participacion_poblacion": 0.0158,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Río Negro": {
+     "gobernadores": [
+      {
+       "nombre": "Alberto Weretilneck",
+       "partido": "Juntos Somos Río Negro",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.719,
+     "participacion": 0.0119,
+     "participacion_poblacion": 0.0164,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Salta": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Sáenz",
+       "partido": "Gana Salta",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.303,
+     "participacion": 0.0411,
+     "participacion_poblacion": 0.0314,
+     "votos": {
+      "pct_sintonia": 0.133,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 1,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "San Juan": {
+     "gobernadores": [
+      {
+       "nombre": "Marcelo Orrego",
+       "partido": "Producción y Trabajo",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.855,
+     "participacion": 0.0146,
+     "participacion_poblacion": 0.0179,
+     "votos": {
+      "pct_sintonia": 0.333,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "San Luis": {
+     "gobernadores": [
+      {
+       "nombre": "Claudio Poggi",
+       "partido": "Avanzar San Luis",
+       "alineado": true
+      }
+     ],
+     "anios_alineado": 1,
+     "anios": 2,
+     "indice": 0.947,
+     "participacion": 0.0101,
+     "participacion_poblacion": 0.0118,
+     "votos": {
+      "pct_sintonia": 0.667,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       }
+      ]
+     }
+    },
+    "Santa Cruz": {
+     "gobernadores": [
+      {
+       "nombre": "Claudio Vidal",
+       "partido": "SER Santa Cruz",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.809,
+     "participacion": 0.0134,
+     "participacion_poblacion": 0.0073,
+     "votos": {
+      "pct_sintonia": 0.0,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Santa Fe": {
+     "gobernadores": [
+      {
+       "nombre": "Maximiliano Pullaro",
+       "partido": "UCR",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 0.62,
+     "participacion": 0.0441,
+     "participacion_poblacion": 0.0772,
+     "votos": {
+      "pct_sintonia": 0.2,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 2,
+        "negativo": 1,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.667
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 2,
+        "negativo": 0,
+        "abstencion": 1,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       }
+      ]
+     }
+    },
+    "Santiago del Estero": {
+     "gobernadores": [
+      {
+       "nombre": "Gerardo Zamora",
+       "partido": "Frente Cívico por Santiago",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.3,
+     "participacion": 0.031,
+     "participacion_poblacion": 0.0231,
+     "votos": {
+      "pct_sintonia": 0.0,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 0,
+        "negativo": 3,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Tierra del Fuego": {
+     "gobernadores": [
+      {
+       "nombre": "Gustavo Melella",
+       "partido": "FORJA",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 2.659,
+     "participacion": 0.0112,
+     "participacion_poblacion": 0.004,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    },
+    "Tucumán": {
+     "gobernadores": [
+      {
+       "nombre": "Osvaldo Jaldo",
+       "partido": "PJ",
+       "alineado": false
+      }
+     ],
+     "anios_alineado": 0,
+     "anios": 2,
+     "indice": 1.649,
+     "participacion": 0.0598,
+     "participacion_poblacion": 0.0377,
+     "votos": {
+      "pct_sintonia": 0.067,
+      "detalle": [
+       {
+        "titulo": "Ley Bases (en general)",
+        "fecha": "2024-06-12",
+        "camara": "Senado",
+        "posicion_gobierno": "afirmativo",
+        "afirmativo": 1,
+        "negativo": 2,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.333
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia en discapacidad",
+        "fecha": "2025-09-04",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al reparto automático de los ATN (Ley 27.794)",
+        "fecha": "2025-09-18",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto a la emergencia pediátrica (Garrahan)",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       },
+       {
+        "titulo": "Insistencia sobre el veto al financiamiento universitario",
+        "fecha": "2025-10-02",
+        "camara": "Senado",
+        "posicion_gobierno": "negativo",
+        "afirmativo": 3,
+        "negativo": 0,
+        "abstencion": 0,
+        "ausente": 0,
+        "pct_sintonia": 0.0
+       }
+      ]
+     }
+    }
+   },
+   "modelo": {
+    "formula": "log_pc ~ alineado + C(anio)",
+    "variable": "alineado",
+    "coef": -0.25511216595617225,
+    "premio_pct": -0.22517041641435842,
+    "ic95_pct": [
+     -0.6940230909771299,
+     0.9621117342375178
+    ],
+    "p_valor": 0.5904753696432161,
+    "n": 48,
+    "provincias": 24
+   }
+  }
+ ]
+}
