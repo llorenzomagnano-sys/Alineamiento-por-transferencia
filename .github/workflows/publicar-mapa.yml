@@ -1,0 +1,31 @@
+name: Publicar mapa
+
+# GitHub Pages sirve la rama gh-pages. Este workflow la mantiene igual a la
+# carpeta docs/ de main, así cada cambio del mapa o de sus datos se publica solo.
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  workflow_run:
+    workflows: ["Actualizar datos"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Copiar docs/ a gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git subtree split --prefix docs -b gh-pages-nueva
+          git push --force origin gh-pages-nueva:gh-pages

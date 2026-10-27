@@ -71,7 +71,7 @@ Para la capa "Cómo votaron", poné en `data/raw/votaciones/` los CSV de las act
 ### Mapa
 
 Para verlo en tu compu: `python -m http.server -d docs` y abrí http://localhost:8000.
-Para publicarlo: en GitHub, Settings → Pages → Branch `main`, carpeta `/docs`.
+Se publica en GitHub Pages desde la rama `gh-pages`, que el workflow `publicar-mapa.yml` mantiene igual a `docs/` en cada cambio.
 
 ## ¿No estás de acuerdo con quién cuenta como "alineado"?
 
