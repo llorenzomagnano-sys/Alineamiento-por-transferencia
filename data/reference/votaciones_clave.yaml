@@ -1,0 +1,79 @@
+# Votaciones clave del Congreso y postura del Poder Ejecutivo en cada una.
+#
+# Criterio de selección: leyes que el gobierno impulsó o resistió en forma
+# explícita. Se excluyen las votaciones libres sin postura oficial (por ejemplo,
+# la IVE de 2018, en la que Macri habilitó el debate pero no fijó postura).
+#
+# `id` tiene que coincidir con la columna `votacion_id` de los CSV de
+# data/raw/votaciones/. Las votaciones sin id se ignoran hasta que se completen.
+#
+# ausencia_favorece_gobierno: true en votaciones que necesitan mayoría
+# especial (por ejemplo, insistir sobre un veto requiere 2/3). Ahí ausentarse
+# o abstenerse ayuda al gobierno, y se cuenta como "en sintonía".
+#
+# ⚠️ VERIFICAR cada fila contra el acta oficial antes de publicar.
+
+- presidencia: macri
+  titulo: Acuerdo con los holdouts (pago a bonistas)
+  fecha: 2016-03
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: macri
+  titulo: Reforma previsional
+  fecha: 2017-12
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: macri
+  titulo: Presupuesto 2019
+  fecha: 2018-10
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: fernandez
+  titulo: Aporte solidario de las grandes fortunas
+  fecha: 2020-11
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: fernandez
+  titulo: Acuerdo con el FMI
+  fecha: 2022-03
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: fernandez
+  titulo: Presupuesto 2023
+  fecha: 2022-10
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: milei
+  titulo: Ley Bases (votación en general)
+  fecha: 2024-06
+  camara: Senado
+  posicion_gobierno: afirmativo
+  id: null
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto a la movilidad jubilatoria
+  fecha: 2024-09
+  camara: Diputados
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: null
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto al financiamiento universitario
+  fecha: 2024-10
+  camara: Diputados
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: null

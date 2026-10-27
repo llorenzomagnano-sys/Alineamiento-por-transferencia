@@ -2,7 +2,7 @@
 
 import argparse
 
-from . import alineamiento, analisis, descarga, graficos, hilo, limpieza
+from . import alineamiento, analisis, descarga, graficos, hilo, limpieza, mapa, votaciones
 
 
 def analizar() -> None:
@@ -14,6 +14,11 @@ def analizar() -> None:
     for ruta in graficos.todos(df, resumen):
         print(f"Gráfico: {ruta}")
     hilo.generar(res)
+    votos = votaciones.por_provincia(votaciones.leer_votos(), votaciones.cargar_clave())
+    if votos.empty:
+        print("Sin votaciones cargadas en data/raw/votaciones/: el mapa sale sin la capa de votos.")
+    mapa.exportar(df, votos, res["modelos"])
+    print(f"Mapa: {mapa.DESTINO}")
     m = res["modelos"]["principal"]
     print(f"\nPremio por alineamiento: {m['premio_pct']:+.1%} (p={m['p_valor']:.3f}, n={m['n']})")
     print("Hilo en output/hilo.md")

@@ -5,6 +5,8 @@ Un análisis abierto y reproducible de las transferencias discrecionales a provi
 
 > Todos los gobiernos acusan al anterior de repartir "a dedo". Este repo no defiende a nadie: mide. Si no te gusta el resultado, el código está acá para que lo revises.
 
+**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/a-dedo/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
+
 ## Qué mide
 
 La **coparticipación federal** es automática: la reparte una ley, el presidente no decide. Pero hay otra caja, las **transferencias del presupuesto nacional a provincias y municipios**, donde sí hay discrecionalidad: obras, convenios, programas, ATN.
@@ -44,6 +46,19 @@ Salidas:
 | `data/processed/resultados.json` | Coeficientes, intervalos de confianza y p-valores |
 | `output/graficos/*.png` | Gráficos en 16:9, listos para X |
 | `output/hilo.md` | Borrador del hilo, con los números completados automáticamente |
+| `docs/datos/mapa.json` | Datos del mapa interactivo (GitHub Pages sirve la carpeta `docs/`) |
+
+### Votaciones
+
+Para la capa "Cómo votaron", poné en `data/raw/votaciones/` los CSV de las actas oficiales
+([Diputados](https://votaciones.hcdn.gob.ar), [Senado](https://www.senado.gob.ar/votaciones/actas)) con las columnas
+`votacion_id, legislador, bloque, provincia, voto`, y completá el `id` de cada ley en
+[`votaciones_clave.yaml`](data/reference/votaciones_clave.yaml). Ese archivo también define qué quería el gobierno en cada votación.
+
+### Mapa
+
+Para verlo en tu compu: `python -m http.server -d docs` y abrí http://localhost:8000.
+Para publicarlo: en GitHub, Settings → Pages → Branch `main`, carpeta `/docs`.
 
 ## ¿No estás de acuerdo con quién cuenta como "alineado"?
 
@@ -64,6 +79,10 @@ src/a_dedo/
   analisis.py      resumen y modelos de efectos fijos
   graficos.py      gráficos para redes
   hilo.py          borrador del hilo a partir de los resultados
+  votaciones.py    votos de los legisladores de cada provincia vs. postura del gobierno
+  mapa.py          exporta los datos del mapa
+docs/              mapa interactivo (HTML/JS sin dependencias)
+scripts/           generación de la geometría (Natural Earth)
 data/reference/    datos de referencia cargados a mano (versionados)
 tests/             tests con datos sintéticos
 ```

@@ -66,16 +66,25 @@ log(transferencias por habitante)_pt = β · alineado_pt + α_p + γ_t + ε_pt
 | alineado × año electoral | Ver si el premio crece antes de votar |
 | Por presidencia (sin efecto fijo de provincia) | Comparación descriptiva entre provincias dentro de cada gobierno |
 
-## 6. Qué NO prueba este análisis
+## 6. Votaciones en el Congreso
+
+Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los legisladores de cada provincia votó como quería el Poder Ejecutivo.
+
+- Se toman en cuenta los votos afirmativos y negativos. Las abstenciones y ausencias **no cuentan**, salvo en votaciones que necesitan mayoría especial (como insistir sobre un veto), donde ausentarse ayuda al gobierno y se cuenta como "en sintonía".
+- Los legisladores representan a su provincia, pero **no responden necesariamente al gobernador**. Una provincia puede tener un gobernador opositor y legisladores que votan con el gobierno, y al revés.
+- Solo se incluyen leyes en las que el gobierno tuvo una postura explícita.
+
+## 7. Qué NO prueba este análisis
 
 - No prueba intención. Una asociación entre alineamiento y transferencias es consistente con favoritismo, pero también con que los gobernadores alineados gestionen mejor los convenios o pidan más.
 - No evalúa si las transferencias fueron necesarias o eficientes.
 
-## 7. Checklist antes de publicar
+## 8. Checklist antes de publicar
 
 - [ ] Verificar cada fila de `gobernadores.csv` y marcar `verificado=si`. Fue cargado a mano y puede tener errores, sobre todo en interinatos y en la etiqueta de coalición.
 - [ ] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
 - [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
 - [ ] Revisar el porcentaje del gasto "sin provincia" que informa el pipeline. Si es alto, mencionarlo en el hilo.
 - [ ] Confirmar los nombres de columnas de la API (`descarga.py`) con la documentación vigente de Presupuesto Abierto.
+- [ ] Completar los `id` de `votaciones_clave.yaml` y verificar la postura del gobierno en cada una.
 - [ ] Contrastar uno o dos totales con los informes de la DNAP (Dirección Nacional de Asuntos Provinciales).

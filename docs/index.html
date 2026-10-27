@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿A dedo? Mapa de transferencias</title>
+  <meta name="description" content="Qué provincias recibieron más plata discrecional del gobierno nacional y cómo votaron sus legisladores. Macri, Alberto Fernández y Milei.">
+  <meta property="og:title" content="¿A dedo? El mapa de la plata y los votos">
+  <meta property="og:description" content="¿Qué provincias recibieron más plata discrecional y cómo votaron sus legisladores? Datos abiertos.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#tabla">Saltar a la tabla de datos</a>
+
+  <header>
+    <h1>¿A dedo? <span aria-hidden="true">👉💰</span></h1>
+    <p class="bajada">
+      ¿Qué provincias recibieron <strong>más plata discrecional</strong> del gobierno nacional
+      y cómo votaron <strong>sus diputados y senadores</strong> en las leyes clave?
+    </p>
+  </header>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <main>
+    <section class="controles" aria-label="Opciones del mapa">
+      <fieldset>
+        <legend>Gobierno</legend>
+        <div id="presidencias" class="segmentado"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Qué mostrar</legend>
+        <div class="segmentado">
+          <button type="button" data-capa="plata" aria-pressed="true"><span aria-hidden="true">💰</span> Plata recibida</button>
+          <button type="button" data-capa="votos" aria-pressed="false"><span aria-hidden="true">🗳️</span> Cómo votaron</button>
+        </div>
+      </fieldset>
+    </section>
+
+    <div class="grilla">
+      <figure class="mapa">
+        <svg id="mapa" role="group" aria-label="Mapa de Argentina por provincia"></svg>
+        <figcaption id="leyenda"></figcaption>
+      </figure>
+
+      <aside id="detalle" class="detalle" aria-live="polite">
+        <p class="pista">Tocá una provincia para ver el detalle.</p>
+      </aside>
+    </div>
+
+    <section id="tabla" class="tabla">
+      <h2>Todas las provincias</h2>
+      <p class="pista">Tocá un encabezado para ordenar.</p>
+      <div class="scroll"><table id="tabla-datos"></table></div>
+    </section>
+
+    <section class="como-leer">
+      <h2>Cómo leer este mapa</h2>
+      <dl>
+        <dt>Plata recibida</dt>
+        <dd>Son las transferencias del presupuesto nacional a la provincia y sus municipios: obras, convenios, programas y ATN.
+          <strong>No incluye la coparticipación</strong>, que es automática por ley. Un valor de
+          <strong>1,5×</strong> significa que la provincia recibió por habitante un 50% más que el promedio del país.</dd>
+        <dt>Gobernador alineado <span class="punto" aria-hidden="true"></span></dt>
+        <dd>El gobernador era del mismo espacio que el presidente o tenía una alianza formal con él.
+          La definición es discutible y está <a href="https://github.com/llorenzomagnano-sys/a-dedo/blob/main/data/reference/presidencias.yaml">publicada</a> para que la revises.</dd>
+        <dt>Cómo votaron</dt>
+        <dd>Es el porcentaje de los legisladores de esa provincia que votaron como quería el gobierno en las leyes clave de cada período.
+          En las insistencias sobre un veto, que necesitan 2/3, ausentarse o abstenerse también ayuda al gobierno y se cuenta así.</dd>
+        <dt>Lo que esto NO prueba</dt>
+        <dd>Recibir más plata no prueba favoritismo: puede haber emergencias, pobreza u obras grandes en curso.
+          Este mapa muestra los datos. Las conclusiones las sacás vos.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fuentes: Presupuesto Abierto (gasto devengado, inciso 5.7 y 5.8), actas de votación de la Cámara de Diputados y del Senado, INDEC (Censo 2022) y Natural Earth (límites).</p>
+    <p><a href="https://github.com/llorenzomagnano-sys/a-dedo">Código, datos y metodología</a> · <span id="generado"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
