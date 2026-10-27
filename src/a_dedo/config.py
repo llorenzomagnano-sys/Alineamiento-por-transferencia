@@ -24,4 +24,4 @@ ANIO_FIN = 2025
 INCISO_TRANSFERENCIAS = 5
 PARTIDAS_PROVINCIALES = {7: "corrientes", 8: "capital"}
 
-REPO_URL = "github.com/llorenzomagnano-sys/a-dedo"
+REPO_URL = "github.com/llorenzomagnano-sys/alineamiento-por-transferencia"

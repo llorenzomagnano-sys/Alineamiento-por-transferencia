@@ -5,7 +5,7 @@ Un análisis abierto y reproducible de las transferencias discrecionales a provi
 
 > Todos los gobiernos acusan al anterior de repartir "a dedo". Este repo no defiende a nadie: mide. Si no te gusta el resultado, el código está acá para que lo revises.
 
-**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/a-dedo/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
+**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/alineamiento-por-transferencia/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
 
 ## Qué mide
 
@@ -27,8 +27,8 @@ Este proyecto toma el **gasto devengado** de esas transferencias (inciso 5, part
 ## Cómo correrlo
 
 ```bash
-git clone https://github.com/llorenzomagnano-sys/a-dedo.git
-cd a-dedo
+git clone https://github.com/llorenzomagnano-sys/alineamiento-por-transferencia.git
+cd alineamiento-por-transferencia
 pip install -e ".[dev]"
 
 # Token gratuito: https://www.presupuestoabierto.gob.ar/api/
