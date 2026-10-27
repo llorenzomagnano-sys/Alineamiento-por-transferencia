@@ -30,9 +30,12 @@
 - programa: "Ley N[º°] ?27\\.260"
   motivo: Acuerdo Nación-Provincias (Ley 27.260), devolución del 15% de la coparticipación con un cronograma fijo.
 
-- programa: "^Transferencias Varias$"
+- programa: "^(?:Transferencias Varias|Erogaciones Figurativas y Transferencias Varias)$"
   jurisdiccion: "Ministerio de Salud"
   motivo: >-
-    Financiamiento de hospitales SAMIC con gestión compartida (Garrahan, El Cruce,
-    El Calafate). La plata va a los hospitales, no al gobierno provincial.
-    VERIFICAR contra el detalle por parcial o subparcial.
+    Funcionamiento de hospitales SAMIC con gestión compartida Nación-provincia:
+    Garrahan, El Cruce, Cuenca Alta Néstor Kirchner, Bicentenario de Esteban
+    Echeverría, El Calafate, Favaloro y Presidente Néstor Kirchner. La plata va a
+    los hospitales, no al gobierno provincial. Verificado con el detalle por
+    actividad de la API (ejercicios 2019, 2024 y 2025). En 2016 el mismo gasto
+    figuraba como "Erogaciones Figurativas y Transferencias Varias".

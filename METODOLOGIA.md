@@ -41,7 +41,7 @@ El período de Milei es el más discutible: no hay gobernadores propios y el apo
 
 ## 3. Población
 
-Censo 2022 (INDEC), constante para todo el período. En los modelos de efectos fijos esto no afecta los resultados: la población constante queda absorbida por el efecto fijo de provincia.
+Censo 2022 (INDEC), **resultados definitivos** (noviembre de 2023), constante para todo el período. Siete provincias tenían cargada la cifra provisoria y se corrigieron. La suma de las 24 jurisdicciones (45.908.061) difiere en un 0,03% del total definitivo de 45.892.285. La única discrepancia entre fuentes es Entre Ríos (1.425.578 contra 1.415.097); se usa la primera, que coincide en dos fuentes. En los modelos de efectos fijos esto no afecta los resultados: la población constante queda absorbida por el efecto fijo de provincia.
 
 ## 4. Indicadores descriptivos
 
@@ -89,10 +89,10 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 
 - [x] Verificar cada fila de `gobernadores.csv` (54 de 54 confirmadas con prensa de cada elección; se agregó la alianza de San Luis con LLA en 2025).
 - [x] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
-- [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
+- [x] Verificar la población del Censo 2022 en `provincias.csv`: 7 provincias corregidas a cifras definitivas.
 - [x] Revisar el porcentaje del gasto "sin provincia": es menor al 1% en todos los años.
 - [x] Confirmar los nombres de columnas de la API contra la especificación oficial de `/api/v1/credito`.
 - [x] Completar los `id` de `votaciones_clave.yaml` (14 votaciones: Senado 2016-2025, Diputados 2016-2018).
-- [ ] Verificar la postura del gobierno en cada votación clave.
-- [ ] Verificar la exclusión de "Transferencias Varias" de Salud (hospitales SAMIC) contra el detalle por parcial.
+- [x] Verificar la postura del gobierno en cada votación clave: en las 14, la mayoría del bloque del presidente votó como indica el archivo.
+- [x] Verificar la exclusión de "Transferencias Varias" de Salud: confirmado por actividad (Garrahan, El Cruce, El Calafate y otros hospitales SAMIC).
 - [ ] Contrastar uno o dos totales con los informes de la DNAP (Dirección Nacional de Asuntos Provinciales).
