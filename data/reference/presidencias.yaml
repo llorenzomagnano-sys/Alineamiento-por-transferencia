@@ -1,0 +1,47 @@
+# Definición de "alineado con el gobierno nacional".
+#
+# Este archivo es una DECISIÓN METODOLÓGICA, no un dato. Está separado de
+# gobernadores.csv (que sí son hechos) a propósito: si no estás de acuerdo con
+# cómo se clasifica a alguien, cambiá este archivo y volvé a correr el análisis.
+#
+# - oficialista: coaliciones (columna `coalicion` de gobernadores.csv) que son
+#   el partido del presidente.
+# - aliados_extra: casos puntuales de gobernadores que no pertenecen a la
+#   coalición del presidente pero tuvieron una alianza electoral o política
+#   formal con ella en esos años.
+
+macri:
+  presidente: Mauricio Macri
+  anio_desde: 2016
+  anio_hasta: 2019
+  oficialista: [Cambiemos/JxC]
+  aliados_extra: []
+
+fernandez:
+  presidente: Alberto Fernández
+  anio_desde: 2020
+  anio_hasta: 2023
+  oficialista: [Peronismo]
+  aliados_extra:
+    # Frente Cívico integró el Frente de Todos a nivel nacional.
+    - {provincia: Santiago del Estero, anio_desde: 2020, anio_hasta: 2023}
+    # Arcioni compitió en 2019 con apoyo del PJ ("Chubut al Frente").
+    - {provincia: Chubut, anio_desde: 2020, anio_hasta: 2023}
+
+milei:
+  presidente: Javier Milei
+  anio_desde: 2024
+  anio_hasta: 2027
+  # No hay gobernadores de La Libertad Avanza en el período: el alineamiento se
+  # define solo por alianzas. Es el período MÁS discutible del análisis.
+  oficialista: [LLA]
+  aliados_extra:
+    # Alianzas electorales con LLA en las legislativas de 2025.
+    - {provincia: Mendoza, anio_desde: 2025, anio_hasta: 2025}
+    - {provincia: Chaco, anio_desde: 2025, anio_hasta: 2025}
+    - {provincia: Entre Ríos, anio_desde: 2025, anio_hasta: 2025}
+    - {provincia: Ciudad Autónoma de Buenos Aires, anio_desde: 2025, anio_hasta: 2025}
+
+# Años con elecciones nacionales (para medir si la "lealtad" se paga más
+# antes de votar).
+anios_electorales: [2017, 2019, 2021, 2023, 2025]

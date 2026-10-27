@@ -1,0 +1,37 @@
+"""Línea de comandos: a-dedo {descargar,analizar,todo}."""
+
+import argparse
+
+from . import alineamiento, analisis, descarga, graficos, hilo, limpieza
+
+
+def analizar() -> None:
+    panel = limpieza.armar_panel(limpieza.leer_crudos())
+    alin = alineamiento.construir(alineamiento.cargar_gobernadores(), alineamiento.cargar_presidencias())
+    df = analisis.unir(panel, alin)
+    res = analisis.correr(df)
+    resumen = analisis.resumen_por_presidencia(df)
+    for ruta in graficos.todos(df, resumen):
+        print(f"Gráfico: {ruta}")
+    hilo.generar(res)
+    m = res["modelos"]["principal"]
+    print(f"\nPremio por alineamiento: {m['premio_pct']:+.1%} (p={m['p_valor']:.3f}, n={m['n']})")
+    print("Hilo en output/hilo.md")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="a-dedo", description=__doc__)
+    sub = parser.add_subparsers(dest="comando", required=True)
+    sub.add_parser("descargar", help="Baja los datos de Presupuesto Abierto")
+    sub.add_parser("analizar", help="Arma el panel, estima modelos, gráficos e hilo")
+    sub.add_parser("todo", help="descargar + analizar")
+    args = parser.parse_args()
+
+    if args.comando in ("descargar", "todo"):
+        descarga.descargar()
+    if args.comando in ("analizar", "todo"):
+        analizar()
+
+
+if __name__ == "__main__":
+    main()

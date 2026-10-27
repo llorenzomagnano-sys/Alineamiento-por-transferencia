@@ -1,0 +1,81 @@
+# Metodología
+
+## 1. Fuente de las transferencias
+
+**Presupuesto Abierto** (Secretaría de Hacienda), endpoint `credito`, ejercicios 2016 a 2025.
+
+- **Variable:** crédito **devengado**. Es lo que efectivamente se ejecutó, no lo presupuestado.
+- **Filtro:** inciso 5 (Transferencias), partidas principales:
+  - **5.7** Transferencias a instituciones provinciales y municipales para financiar gastos corrientes
+  - **5.8** Ídem, para gastos de capital
+- **Provincia:** se toma de la ubicación geográfica del gasto. El gasto clasificado como *Nacional*, *Interprovincial* o *No clasificado* se descarta, y el pipeline informa qué porcentaje del total representa.
+
+### Qué queda afuera
+
+- **Coparticipación federal y leyes especiales:** son automáticas y no pasan por el inciso 5.
+- **Obra pública ejecutada directamente por Nación** (inciso 4, Vialidad, etc.): tiene un componente discrecional, pero no es una transferencia al gobierno provincial. Es una posible extensión.
+- **ATN (Aportes del Tesoro Nacional):** se ejecutan como transferencias desde el Ministerio del Interior, así que deberían quedar dentro de 5.7. Conviene verificarlo con los informes de la DNAP.
+
+## 2. Alineamiento político
+
+Para cada provincia y año se registra quién era gobernador (`gobernadores.csv`). Los mandatos empiezan el 10 de diciembre, así que el año presupuestario *Y* se asigna al gobernador que asumió en diciembre de *Y−1*.
+
+Un gobernador está **alineado** si:
+
+- su coalición es la del presidente (**oficialista**), o
+- tuvo una alianza electoral o política formal con el oficialismo en ese período (**aliado**, listado explícitamente en `presidencias.yaml`).
+
+| Presidencia | Oficialismo | Criterio para aliados |
+|---|---|---|
+| Macri 2016-19 | Cambiemos (PRO, UCR, CC) | ninguno |
+| Fernández 2020-23 | Frente de Todos | Santiago del Estero (Frente Cívico) y Chubut (Arcioni) |
+| Milei 2024-25 | La Libertad Avanza (sin gobernadores propios) | alianzas electorales con LLA en 2025 |
+
+El período de Milei es el más discutible: no hay gobernadores propios y el apoyo legislativo de los gobernadores fue cambiando. Por eso se reporta también una especificación con **solo oficialistas** y se invita a probar otras definiciones.
+
+## 3. Población
+
+Censo 2022 (INDEC), constante para todo el período. En los modelos de efectos fijos esto no afecta los resultados: la población constante queda absorbida por el efecto fijo de provincia.
+
+## 4. Indicadores descriptivos
+
+- **Participación:** porcentaje del total nacional de transferencias que recibe cada provincia en un año.
+- **Índice de sobrerrepresentación:** participación en las transferencias dividida por la participación en la población. Si es mayor a 1, la provincia recibe más de lo que le tocaría por habitante.
+- **Torta por presidencia:** promedio anual del porcentaje de transferencias que fue a provincias alineadas, comparado con el promedio anual del porcentaje de población que vive en ellas.
+
+Esto es **descriptivo**. Una provincia puede recibir más por razones legítimas: pobreza, desastres naturales o una obra grande en curso.
+
+## 5. Modelo principal
+
+```
+log(transferencias por habitante)_pt = β · alineado_pt + α_p + γ_t + ε_pt
+```
+
+- **α_p (efecto fijo de provincia):** compara a cada provincia consigo misma. Lo que hace distinta a Formosa de Córdoba de forma permanente queda absorbido.
+- **γ_t (efecto fijo de año):** descuenta lo que afecta a todas las provincias por igual, como la inflación, el ajuste de 2024 o la pandemia. Por eso **no hace falta deflactar**: en logaritmos, el deflactor queda absorbido por γ_t.
+- **Identificación:** sale de las provincias que **cambian de alineamiento**, ya sea por cambio de presidente o de gobernador (por ejemplo, Buenos Aires: Vidal con Macri, Kicillof con Fernández, Kicillof con Milei).
+- **Errores estándar:** agrupados por provincia (24 clusters; con pocos clusters los intervalos pueden ser algo optimistas).
+- **Lectura:** `exp(β) − 1` es el premio porcentual por estar alineado.
+
+### Robustez
+
+| Especificación | Para qué |
+|---|---|
+| Solo oficialistas | Sacar la discrecionalidad en la definición de "aliado" |
+| Sin AMBA | Ver si el resultado depende de Buenos Aires y CABA |
+| alineado × año electoral | Ver si el premio crece antes de votar |
+| Por presidencia (sin efecto fijo de provincia) | Comparación descriptiva entre provincias dentro de cada gobierno |
+
+## 6. Qué NO prueba este análisis
+
+- No prueba intención. Una asociación entre alineamiento y transferencias es consistente con favoritismo, pero también con que los gobernadores alineados gestionen mejor los convenios o pidan más.
+- No evalúa si las transferencias fueron necesarias o eficientes.
+
+## 7. Checklist antes de publicar
+
+- [ ] Verificar cada fila de `gobernadores.csv` y marcar `verificado=si`. Fue cargado a mano y puede tener errores, sobre todo en interinatos y en la etiqueta de coalición.
+- [ ] Revisar los casos de `aliados_extra` en `presidencias.yaml`.
+- [ ] Verificar la población del Censo 2022 en `provincias.csv` contra INDEC.
+- [ ] Revisar el porcentaje del gasto "sin provincia" que informa el pipeline. Si es alto, mencionarlo en el hilo.
+- [ ] Confirmar los nombres de columnas de la API (`descarga.py`) con la documentación vigente de Presupuesto Abierto.
+- [ ] Contrastar uno o dos totales con los informes de la DNAP (Dirección Nacional de Asuntos Provinciales).

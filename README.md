@@ -1,0 +1,75 @@
+# ¿A dedo? 👉💰
+
+**¿El gobierno nacional le da más plata a los gobernadores amigos?**
+Un análisis abierto y reproducible de las transferencias discrecionales a provincias en Argentina durante los gobiernos de **Macri, Alberto Fernández y Milei** (2016-2025).
+
+> Todos los gobiernos acusan al anterior de repartir "a dedo". Este repo no defiende a nadie: mide. Si no te gusta el resultado, el código está acá para que lo revises.
+
+## Qué mide
+
+La **coparticipación federal** es automática: la reparte una ley, el presidente no decide. Pero hay otra caja, las **transferencias del presupuesto nacional a provincias y municipios**, donde sí hay discrecionalidad: obras, convenios, programas, ATN.
+
+Este proyecto toma el **gasto devengado** de esas transferencias (inciso 5, partidas 7 y 8 del clasificador por objeto del gasto) por provincia y por año. Después lo cruza con el **alineamiento político** de cada gobernador con el presidente de turno.
+
+## Preguntas
+
+1. ¿Qué porcentaje de las transferencias se llevan las provincias alineadas, comparado con el porcentaje de la población que vive en ellas?
+2. Comparando a **la misma provincia** cuando está alineada y cuando no lo está, ¿recibe más?
+3. ¿El premio por lealtad crece en **años electorales**?
+4. ¿Cómo le fue a **Córdoba**, que casi nunca estuvo alineada con nadie?
+
+## Resultados
+
+> ⏳ Pendiente de la primera corrida con datos reales. Los resultados quedan en `data/processed/` y los gráficos en `output/graficos/`.
+
+## Cómo correrlo
+
+```bash
+git clone https://github.com/llorenzomagnano-sys/a-dedo.git
+cd a-dedo
+pip install -e ".[dev]"
+
+# Token gratuito: https://www.presupuestoabierto.gob.ar/api/
+export PRESUPUESTO_ABIERTO_TOKEN=tu_token
+
+a-dedo todo        # descarga + análisis + gráficos + borrador del hilo
+```
+
+Salidas:
+
+| Archivo | Qué es |
+|---|---|
+| `data/processed/panel_provincia_anio.csv` | Panel provincia-año con transferencias, población y alineamiento |
+| `data/processed/resumen_por_presidencia.csv` | La "torta" por presidencia |
+| `data/processed/resultados.json` | Coeficientes, intervalos de confianza y p-valores |
+| `output/graficos/*.png` | Gráficos en 16:9, listos para X |
+| `output/hilo.md` | Borrador del hilo, con los números completados automáticamente |
+
+## ¿No estás de acuerdo con quién cuenta como "alineado"?
+
+Bien. Es la parte más discutible del análisis y por eso está separada:
+
+- [`data/reference/gobernadores.csv`](data/reference/gobernadores.csv): **hechos** (quién gobernó, de qué partido).
+- [`data/reference/presidencias.yaml`](data/reference/presidencias.yaml): **definición** (qué cuenta como alineado en cada gobierno).
+
+Cambiá el YAML, corré `a-dedo analizar` y fijate si el resultado se mantiene. Si con una definición razonable distinta cambia, abrí un issue: eso también es un hallazgo.
+
+## Estructura
+
+```
+src/a_dedo/
+  descarga.py      API de Presupuesto Abierto
+  limpieza.py      crudo → panel provincia-año
+  alineamiento.py  gobernadores + definición → alineado sí/no
+  analisis.py      resumen y modelos de efectos fijos
+  graficos.py      gráficos para redes
+  hilo.py          borrador del hilo a partir de los resultados
+data/reference/    datos de referencia cargados a mano (versionados)
+tests/             tests con datos sintéticos
+```
+
+Metodología completa en [METODOLOGIA.md](METODOLOGIA.md).
+
+## Licencia
+
+Código bajo MIT. Los datos son de fuentes públicas oficiales (Presupuesto Abierto e INDEC).
