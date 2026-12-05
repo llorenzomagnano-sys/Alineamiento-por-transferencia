@@ -16,11 +16,18 @@ Dentro de 5.7 y 5.8 hay programas que el gobierno **está obligado a pagar**: po
 
 La lista y la justificación de cada exclusión están en [`programas_no_discrecionales.yaml`](data/reference/programas_no_discrecionales.yaml). Como robustez, el modelo también se estima **con todas las transferencias** (`incluyendo_obligatorias`).
 
+### ATN (Aportes del Tesoro Nacional): están incluidos
+
+Se verificó con el detalle por actividad de Presupuesto Abierto (datasets `credito-anual` 2016-2025). Los ATN figuran como la actividad *Aportes del Tesoro Nacional (ATN)* del programa *Relaciones con las Provincias y Desarrollo Regional*, financiada con recursos con afectación específica (el fondo ATN de la Ley 23.548). Ese programa pasó por el Ministerio del Interior (2017-2024) y la Jefatura de Gabinete (2025), pero en todos los años el 100% de lo devengado se imputa a la **partida 5.7** con una provincia como ubicación geográfica, y ninguna regla de exclusión lo alcanza. Por lo tanto, los ATN forman parte del indicador principal.
+
+Los totales coinciden con los que publicó la prensa a partir de datos oficiales: $179.528 millones en 2023, $49.800 millones en 2024 y $209.000 millones en 2025 (en 2024, Misiones recibió $13.000 millones, la mayor asignación). Pesan entre el 2% y el 3% de las transferencias discrecionales en 2017-2019, el 21% en 2020, el 12% en 2023, el 8% en 2024 y el 17% en 2025. El detalle por provincia y año está en [`atn_presupuesto_abierto.csv`](data/reference/atn_presupuesto_abierto.csv).
+
+En 2016 los ATN no aparecen como actividad separada en el dataset, así que no se pudieron identificar para ese año.
+
 ### Qué queda afuera
 
 - **Coparticipación federal y leyes especiales:** son automáticas y no pasan por el inciso 5.
 - **Obra pública ejecutada directamente por Nación** (inciso 4, Vialidad, etc.): tiene un componente discrecional, pero no es una transferencia al gobierno provincial. Es una posible extensión.
-- **ATN (Aportes del Tesoro Nacional):** se ejecutan como transferencias desde el Ministerio del Interior, así que deberían quedar dentro de 5.7. Conviene verificarlo con los informes de la DNAP.
 
 ## 2. Alineamiento político
 
@@ -70,6 +77,8 @@ log(transferencias por habitante)_pt = β · alineado_pt + α_p + γ_t + ε_pt
 | Solo oficialistas | Sacar la discrecionalidad en la definición de "aliado" |
 | Sin AMBA | Ver si el resultado depende de Buenos Aires y CABA |
 | alineado × año electoral | Ver si el premio crece antes de votar |
+| Sin las 12 provincias con discrepancia DNAP | Ver si el resultado depende de las provincias donde las dos fuentes difieren más en 2024 (ver sección 8) |
+| Hasta 2023 | Ver si el resultado depende de 2024-2025 |
 | Por presidencia (sin efecto fijo de provincia) | Comparación descriptiva entre provincias dentro de cada gobierno |
 
 ## 6. Votaciones en el Congreso
@@ -97,8 +106,8 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - [x] Verificar la postura del gobierno en cada votación clave: en las 14, la mayoría del bloque del presidente votó como indica el archivo.
 - [x] Verificar la exclusión de "Transferencias Varias" de Salud: confirmado por actividad (Garrahan, El Cruce, El Calafate y otros hospitales SAMIC).
 - [x] Contrastar los totales con la información de la DNAP (ver abajo): coinciden en 2016-2023.
-- [ ] Explicar la diferencia de 2024-2025 con lo que registran las provincias (ver abajo).
-- [ ] Verificar que los ATN quedan dentro de la partida 5.7.
+- [x] Analizar la diferencia de 2024-2025 con lo que registran las provincias (ver abajo): no se explica por ANSES ni por los ATN, y el resultado principal se sostiene sin esas provincias.
+- [x] Verificar que los ATN quedan dentro de la partida 5.7 (ver sección 1).
 
 ### Contraste con lo que registran las provincias
 
@@ -117,4 +126,30 @@ Se comparó el total de transferencias de este proyecto (partidas 5.7 y 5.8, obl
 | 2024 | 0,89 |
 | 2025 | 0,76 |
 
-Entre provincias, la correlación entre las dos mediciones es mayor a 0,96 en todos los años controlados. Hasta 2023 el contraste valida la fuente. En 2024-2025, en cambio, algunas provincias registran bastante más de lo que se mide acá: Córdoba (en 2024, unos $169.000 millones registrados contra $30.000 millones medidos), Santa Fe, Jujuy y Misiones. Todavía no está identificado qué explica la diferencia (pueden ser transferencias de organismos que no están en la partida 5.7-5.8, diferencias de imputación entre devengado y caja, o transferencias que no vienen de Nación). Como el resultado del período de Milei sale de esos dos años, conviene resolverlo antes de publicar.
+Hasta 2023 el contraste valida la fuente: el total coincide y, entre las 22 provincias sin el AMBA, la correlación de las transferencias **por habitante** entre las dos mediciones está entre 0,71 y 0,94.
+
+**En 2024-2025 el contraste se rompe.** El agregado todavía parece razonable (0,89 y 0,76) solo porque lo sostiene CABA, que recibe la cautelar de la Corte. Sin CABA, el cociente cae a 0,75 en 2024 y a 0,62 en 2025, y la correlación por habitante entre provincias baja a 0,15 y 0,35. Las diferencias más grandes en 2024:
+
+| Medido acá / registrado por la provincia, 2024 | Provincias |
+|---|---|
+| Menos de 0,5 (la provincia registra mucho más) | Córdoba (0,18), Jujuy (0,24), Santa Fe (0,28), Tierra del Fuego (0,29), Catamarca (0,34), San Luis (0,37), Mendoza (0,38), San Juan (0,42), Misiones (0,43) |
+| Más de 2 (acá se mide mucho más) | Neuquén (4,36), Santa Cruz (3,20), Santiago del Estero (2,12) |
+
+**Qué se descartó** (con el detalle completo de Presupuesto Abierto, todos los incisos y partidas, 2023-2025):
+
+- **Compensación de ANSES a las cajas no transferidas.** No explica la brecha, sino que va en sentido contrario. Esas transferencias ya están dentro del indicador (actividad *Transferencias a Cajas Previsionales Provinciales*, partida 5.7.1) y en 2024 se cortaron: Córdoba recibió $12.863 millones en 2023 y nada en 2024; Santa Fe, $11.396 millones y nada. En 2024 solo cobró Entre Ríos ($26.000 millones) y en 2025 Córdoba y Chaco ($40.000 millones cada una), Entre Ríos y La Pampa. Lo que ANSES registra con ubicación en cada provincia en la partida 5.5.4 son aportes al PAMI, que no van al gobierno provincial.
+- **ATN mal clasificados.** Están todos en 5.7 (ver sección 1).
+- **Transferencias imputadas como *Nacional* o *No clasificado*.** En 5.7-5.8 suman menos de $2.000 millones en 2024.
+- **Transferencias a esas provincias en otras partidas.** Fuera de 5.7-5.8 solo aparecen universidades nacionales (5.6), PAMI (5.5.4), empresas públicas nacionales (5.5.2) y transferencias al sector privado (5.1-5.2), que no son recursos del gobierno provincial.
+
+**Qué queda como explicación.** Lo que las provincias registran de más no sale del presupuesto de la Administración Nacional: puede venir de fondos fiduciarios (que no están en Presupuesto Abierto), de organismos internacionales, de municipios o del sector privado, o de diferencias de registro (caja contra devengado, en particular pagos de 2023 cobrados en 2024). La serie AIF no abre las transferencias recibidas por origen, así que con esta fuente no se puede separar. Para cerrarlo habría que ir a la cuenta de inversión de cada provincia (por ejemplo, Córdoba y Santa Fe).
+
+**Por qué no invalida el indicador.** El proyecto mide decisiones del gobierno nacional, y Presupuesto Abierto es el registro de esas decisiones con una definición constante en todo el período. La caída general de 2024 la absorbe el efecto fijo de año. Lo que podría sesgar el resultado es que la brecha se concentre en ciertas provincias, y eso se controló:
+
+| Especificación | Premio por estar alineado | IC 95% | n |
+|---|---|---|---|
+| Principal | +39% | +18% a +64% | 240 |
+| Sin las 12 provincias con discrepancia | +47% | +12% a +92% | 120 |
+| Solo 2016-2023 | +37% | +11% a +68% | 192 |
+
+El resultado principal no depende de esas provincias ni de los años 2024-2025. Sí conviene leer con cautela la comparación descriptiva del período de Milei (`descriptivo_milei`), que sale solo de esos dos años.
