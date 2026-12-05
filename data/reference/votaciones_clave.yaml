@@ -6,9 +6,12 @@
 #
 # id: "S<n>" = acta del Senado (senado.gob.ar/votaciones/detalleActa/<n>)
 #     "D<n>" = acta de Diputados (datos.hcdn.gob.ar, acta_id <n>)
-# Los datos abiertos de Diputados solo llegan hasta 2018. Para 2020-2025 se
-# usa solo el Senado, porque votaciones.hcdn.gob.ar no es accesible de forma
-# automatizada.
+#     "H<n>" = acta de votaciones.hcdn.gob.ar (id <n>), tomada del espejo
+#              diputados.argentinadatos.com porque el sitio oficial bloquea las
+#              descargas automatizadas. Los conteos por provincia están en
+#              votaciones_diputados_hcdn.csv.
+# Los datos abiertos de Diputados solo llegan hasta 2018. Para Fernández
+# (2020-2023) Diputados sigue pendiente: el espejo no tiene esas actas.
 #
 # ausencia_favorece_gobierno: true en votaciones que necesitan mayoría
 # especial (por ejemplo, insistir sobre un veto requiere 2/3). Ahí ausentarse
@@ -84,10 +87,25 @@
 # --- Milei ----------------------------------------------------------------
 - presidencia: milei
   titulo: Ley Bases (en general)
+  fecha: 2024-04-30
+  camara: Diputados
+  posicion_gobierno: afirmativo
+  id: H5142          # O.D. 7, en general: 142-106
+
+- presidencia: milei
+  titulo: Ley Bases (en general)
   fecha: 2024-06-12
   camara: Senado
   posicion_gobierno: afirmativo
   id: S2445          # 36-36, desempató la vicepresidenta
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto a la emergencia en discapacidad
+  fecha: 2025-08-20
+  camara: Diputados
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: H5735          # Ley 27.793: 172-73
 
 - presidencia: milei
   titulo: Insistencia sobre el veto a la emergencia en discapacidad
@@ -107,11 +125,27 @@
 
 - presidencia: milei
   titulo: Insistencia sobre el veto a la emergencia pediátrica (Garrahan)
+  fecha: 2025-09-17
+  camara: Diputados
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: H5762          # Ley 27.796: 181-60
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto a la emergencia pediátrica (Garrahan)
   fecha: 2025-10-02
   camara: Senado
   posicion_gobierno: negativo
   ausencia_favorece_gobierno: true
   id: S2597          # 59-7
+
+- presidencia: milei
+  titulo: Insistencia sobre el veto al financiamiento universitario
+  fecha: 2025-09-17
+  camara: Diputados
+  posicion_gobierno: negativo
+  ausencia_favorece_gobierno: true
+  id: H5766          # Ley 27.795: 174-67
 
 - presidencia: milei
   titulo: Insistencia sobre el veto al financiamiento universitario

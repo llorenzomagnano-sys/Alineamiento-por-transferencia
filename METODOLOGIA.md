@@ -88,7 +88,7 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - Se toman en cuenta los votos afirmativos y negativos. Las abstenciones y ausencias **no cuentan**, salvo en votaciones que necesitan mayoría especial (como insistir sobre un veto), donde ausentarse ayuda al gobierno y se cuenta como "en sintonía".
 - Los legisladores representan a su provincia, pero **no responden necesariamente al gobernador**. Una provincia puede tener un gobernador opositor y legisladores que votan con el gobierno, y al revés.
 - Solo se incluyen leyes en las que el gobierno tuvo una postura explícita.
-- **Cobertura:** el Senado se cubre en todo el período (2016-2025); Diputados, solo en 2016-2018. Los datos abiertos de la Cámara de Diputados llegan hasta 2018 y el sitio de votaciones nominales no admite descargas automatizadas. Por eso, para Fernández y Milei la capa de votaciones refleja solo a los senadores. Sumar Diputados 2019-2025 queda como mejora pendiente (hay que bajar las actas a mano).
+- **Cobertura:** el Senado se cubre en todo el período (2016-2025). Diputados se cubre en 2016-2018 (datos abiertos de la Cámara) y en 2024-2025 (Ley Bases y las insistencias sobre los vetos a discapacidad, Garrahan y universidades). El sitio oficial de votaciones nominales bloquea las descargas automatizadas, así que las actas 2024-2025 se tomaron del espejo [diputados.argentinadatos.com](https://diputados.argentinadatos.com), que replica las actas oficiales con el voto de cada diputado, y se guardaron como conteos por provincia en [`votaciones_diputados_hcdn.csv`](data/reference/votaciones_diputados_hcdn.csv). Los totales coinciden con los resultados oficiales de cada acta; en dos votaciones queda afuera un diputado sin provincia en el espejo. Para Fernández (2020-2023) la capa de votaciones refleja solo a los senadores, porque el espejo no tiene esas actas. La insistencia sobre el veto a los ATN no aparece entre las actas de Diputados del espejo, así que esa votación sigue solo con el Senado.
 
 ## 7. Qué NO prueba este análisis
 
@@ -102,7 +102,7 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - [x] Verificar la población del Censo 2022 en `provincias.csv`: 7 provincias corregidas a cifras definitivas.
 - [x] Revisar el porcentaje del gasto "sin provincia": es menor al 1% en todos los años.
 - [x] Confirmar los nombres de columnas de la API contra la especificación oficial de `/api/v1/credito`.
-- [x] Completar los `id` de `votaciones_clave.yaml` (14 votaciones: Senado 2016-2025, Diputados 2016-2018).
+- [x] Completar los `id` de `votaciones_clave.yaml` (18 votaciones: Senado 2016-2025, Diputados 2016-2018 y 2024-2025).
 - [x] Verificar la postura del gobierno en cada votación clave: en las 14, la mayoría del bloque del presidente votó como indica el archivo.
 - [x] Verificar la exclusión de "Transferencias Varias" de Salud: confirmado por actividad (Garrahan, El Cruce, El Calafate y otros hospitales SAMIC).
 - [x] Contrastar los totales con la información de la DNAP (ver abajo): coinciden en 2016-2023.

@@ -3,6 +3,10 @@
 - Senado: actas en senado.gob.ar (todos los años). id = "S<número de acta>".
 - Diputados: portal de datos abiertos datos.hcdn.gob.ar, que solo cubre hasta
   2018 (período 136). id = "D<acta_id>".
+- Diputados desde 2019: actas de votaciones.hcdn.gob.ar, que bloquea las
+  descargas automatizadas. Se toman del espejo diputados.argentinadatos.com y se
+  guardan como conteos por provincia en data/reference/votaciones_diputados_hcdn.csv
+  (ver actualizar_diputados_hcdn). id = "H<id del acta>".
 
 Deja un CSV por votación en data/raw/votaciones/, con el formato que espera
 votaciones.leer_votos().
@@ -15,7 +19,7 @@ import re
 import pandas as pd
 import requests
 
-from .votaciones import CARPETA, cargar_clave
+from .votaciones import CARPETA, DIPUTADOS_HCDN, cargar_clave
 
 SENADO = "https://www.senado.gob.ar/votaciones"
 HCDN_DETALLE = (
@@ -74,6 +78,51 @@ def diputados_actas(ids: list[str]) -> dict[str, pd.DataFrame]:
             ["legislador", "bloque", "provincia", "voto"]
         ]
     return salida
+
+
+ESPEJO_HCDN = "https://diputados.argentinadatos.com/actas/{}/_payload.json"
+
+
+def _desaplanar(datos: list):
+    """Reconstruye el payload de Nuxt (formato devalue: referencias por índice)."""
+    envoltorios = {"ShallowReactive", "Reactive", "Ref", "ShallowRef"}
+
+    def valor(i):
+        if not isinstance(i, int) or i < 0:
+            return None
+        v = datos[i]
+        if isinstance(v, list):
+            if v and isinstance(v[0], str) and v[0] in envoltorios | {"Date"}:
+                return v[1] if v[0] == "Date" else valor(v[1])
+            return [valor(x) for x in v]
+        if isinstance(v, dict):
+            return {k: valor(x) for k, x in v.items()}
+        return v
+
+    return valor(0)
+
+
+def diputados_hcdn_espejo(acta: str) -> pd.DataFrame:
+    """Votos nominales de un acta de votaciones.hcdn.gob.ar, desde el espejo."""
+    datos = _desaplanar(requests.get(ESPEJO_HCDN.format(acta), timeout=120).json())
+    votos = datos["data"][f"acta-{acta}"]["votos"]
+    return pd.DataFrame([
+        {"legislador": v["diputado"], "bloque": (v.get("diputadoObj") or {}).get("bloque"),
+         "provincia": (v.get("diputadoObj") or {}).get("provincia"), "voto": v["tipoVoto"].upper()}
+        for v in votos
+    ])
+
+
+def actualizar_diputados_hcdn(destino=DIPUTADOS_HCDN) -> None:
+    """Rehace los conteos por provincia de las actas "H" de votaciones_clave.yaml."""
+    partes = []
+    for v in cargar_clave():
+        vid = str(v["id"])
+        if vid.startswith("H"):
+            df = diputados_hcdn_espejo(vid[1:]).dropna(subset=["provincia"])
+            partes.append(df.groupby(["provincia", "voto"]).size().rename("legisladores")
+                          .reset_index().assign(votacion_id=vid))
+    pd.concat(partes)[["votacion_id", "provincia", "voto", "legisladores"]].to_csv(destino, index=False)
 
 
 def descargar(carpeta=CARPETA) -> None:
