@@ -12,24 +12,25 @@
   --contorno: #ffffff;
   --alineado: #111111;
   --foco: #ffbf00;
-  /* Divergente azul-naranja, apto para daltonismo: menos / promedio / más */
-  --div-0: #b35806; --div-1: #f1a340; --div-2: #fee0b6; --div-3: #f2f2f2;
-  --div-4: #d8daeb; --div-5: #998ec3; --div-6: #542788;
-  /* Secuencial para % de votos en sintonía */
-  --seq-0: #f0f9e8; --seq-1: #bae4bc; --seq-2: #7bccc4; --seq-3: #43a2ca; --seq-4: #0868ac;
+  /* Divergente rojo-azul con gris al medio: recibió menos / promedio / recibió más */
+  --div-0: #b2182b; --div-1: #e0785a; --div-2: #f4c2a8; --div-3: #e8e8e8;
+  --div-4: #a9cde3; --div-5: #4a90c2; --div-6: #1d4f8c;
+  /* Secuencial violeta para % de votos con el gobierno */
+  --seq-0: #efedf5; --seq-1: #c7c2e0; --seq-2: #9e9ac8; --seq-3: #6d63ad; --seq-4: #47237f;
+  --mas: #1d4f8c; --menos: #b2182b;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --fondo: #121417; --superficie: #1c1f24; --texto: #eceef1; --suave: #a3a9b3;
     --borde: #353a42; --acento: #7fb0ff; --sin-dato: #2c3036; --contorno: #121417;
-    --alineado: #ffffff; --alerta-fondo: #3a2f12; --alerta-texto: #ffd98a; --div-3: #3a3d42;
+    --alineado: #ffffff; --alerta-fondo: #3a2f12; --alerta-texto: #ffd98a; --div-3: #4a4d52; --mas: #7fb0ff; --menos: #ff8a7a;
   }
 }
 :root[data-theme="dark"] {
   --fondo: #121417; --superficie: #1c1f24; --texto: #eceef1; --suave: #a3a9b3;
   --borde: #353a42; --acento: #7fb0ff; --sin-dato: #2c3036; --contorno: #121417;
-  --alineado: #ffffff; --alerta-fondo: #3a2f12; --alerta-texto: #ffd98a; --div-3: #3a3d42;
+  --alineado: #ffffff; --alerta-fondo: #3a2f12; --alerta-texto: #ffd98a; --div-3: #4a4d52; --mas: #7fb0ff; --menos: #ff8a7a;
 }
 
 * { box-sizing: border-box; }
@@ -78,13 +79,33 @@ legend { font-size: 14px; color: var(--suave); margin-bottom: 6px; font-weight: 
 figcaption { font-size: 14px; color: var(--suave); margin-top: 8px; }
 .escala { display: flex; height: 14px; border-radius: 4px; overflow: hidden; margin: 6px 0 2px; }
 .escala span { flex: 1; }
-.escala-etq { display: flex; justify-content: space-between; font-size: 13px; }
+.ley-tit { font-weight: 600; color: var(--texto); }
+.escala-marcas { position: relative; height: 16px; font-size: 12px; }
+.escala-marcas span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.escala-etq { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-top: 2px; }
+.ley-pie { margin-top: 6px; }
 .punto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--alineado); vertical-align: middle; }
 
 .detalle { background: var(--superficie); border: 1px solid var(--borde); border-radius: 14px; padding: 18px 20px; min-height: 200px; }
 .detalle h2 { margin: 0 0 4px; font-size: 26px; }
 .pista { color: var(--suave); font-size: 15px; }
-.cifra { font-size: 40px; font-weight: 800; line-height: 1.1; margin: 10px 0 2px; }
+.cifra { font-size: 44px; font-weight: 800; line-height: 1.1; margin: 10px 0 2px; }
+.cifra.mas { color: var(--mas); }
+.cifra.menos { color: var(--menos); }
+
+.en-palabras .principal { font-size: 19px; max-width: 46em; margin: 0 0 14px; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 8px; }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; }
+.tarjeta.activa { border-color: var(--texto); }
+.tarjeta h3 { margin: 0 0 6px; font-size: 19px; }
+.tarjeta h3 small { display: block; font-size: 13px; font-weight: 400; color: var(--suave); }
+.tarjeta p { margin: 0 0 10px; font-size: 15.5px; }
+.tarjeta .ver { margin-top: auto; align-self: flex-start; font: inherit; font-size: 15px; padding: 8px 14px; min-height: 40px;
+  border-radius: 999px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); cursor: pointer; }
+.resumen-gobierno { background: var(--superficie); border: 1px solid var(--borde); border-left: 6px solid var(--acento);
+  border-radius: 14px; padding: 4px 20px 10px; margin-top: 20px; }
+.resumen-gobierno h2 { margin-top: 14px; }
+.resumen-gobierno p { max-width: 52em; }
 .etiqueta { display: inline-block; font-size: 14px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin: 2px 4px 2px 0; }
 .etiqueta.si { background: var(--texto); color: var(--fondo); }
 .etiqueta.no { border: 1px solid var(--borde); color: var(--suave); }

@@ -16,14 +16,21 @@
   <header>
     <h1>Transferencias discrecionales y alineamiento político</h1>
     <p class="bajada">
-      ¿Qué provincias recibieron <strong>más plata discrecional</strong> del gobierno nacional
-      y cómo votaron <strong>sus diputados y senadores</strong> en las leyes clave?
+      ¿Los presidentes le dan más plata a las provincias de gobernadores amigos?
+      ¿Y las provincias opositoras que reciben plata votan con el gobierno en el Congreso?
     </p>
   </header>
 
   <div id="aviso" class="aviso" role="status" hidden></div>
 
   <main>
+    <section class="en-palabras" aria-labelledby="titulo-palabras">
+      <h2 id="titulo-palabras">En pocas palabras</h2>
+      <p id="principal" class="principal"></p>
+      <div id="por-gobierno" class="tarjetas"></div>
+    </section>
+
+    <h2 id="explorar">Explorá provincia por provincia</h2>
     <section class="controles" aria-label="Opciones del mapa">
       <fieldset>
         <legend>Gobierno</legend>
@@ -49,6 +56,8 @@
       </aside>
     </div>
 
+    <section id="resumen-gobierno" class="resumen-gobierno" aria-live="polite"></section>
+
     <section id="tabla" class="tabla">
       <h2>Todas las provincias</h2>
       <p class="pista">Tocá un encabezado para ordenar.</p>
@@ -59,15 +68,16 @@
       <h2>Cómo leer este mapa</h2>
       <dl>
         <dt>Plata recibida</dt>
-        <dd>Son las transferencias del presupuesto nacional a la provincia y sus municipios: obras, convenios, programas y ATN.
+        <dd>Son las transferencias del presupuesto nacional a la provincia y sus municipios que dependen de una decisión del gobierno: obras, convenios, programas y ATN.
           <strong>No incluye la coparticipación</strong>, que es automática por ley, ni lo que Nación está obligada a pagar
-          por ley, fallo judicial o fórmula fija (FONID, la cautelar de la Corte por CABA, hospitales SAMIC). Un valor de
-          <strong>1,5×</strong> significa que la provincia recibió por habitante un 50% más que el promedio del país.</dd>
-        <dt>Gobernador alineado <span class="punto" aria-hidden="true"></span></dt>
+          por ley, fallo judicial o fórmula fija (FONID, la cautelar de la Corte por CABA, hospitales SAMIC).
+          <strong>+50%</strong> significa que la provincia recibió por habitante un 50% más que el promedio del país;
+          <strong>−50%</strong>, la mitad. Se mide por habitante para poder comparar provincias grandes y chicas.</dd>
+        <dt>Gobernador aliado <span class="punto" aria-hidden="true"></span></dt>
         <dd>El gobernador era del mismo espacio que el presidente o tenía una alianza formal con él.
           La definición es discutible y está <a href="https://github.com/llorenzomagnano-sys/Alineamiento-por-transferencia/blob/main/data/reference/presidencias.yaml">publicada</a> para que la revises.</dd>
         <dt>Cómo votaron</dt>
-        <dd>Es el porcentaje de los legisladores de esa provincia que votaron como quería el gobierno en las leyes clave de cada período.
+        <dd>Es el porcentaje de los diputados y senadores de esa provincia que votaron como quería el gobierno en las leyes clave de cada período.
           En las insistencias sobre un veto, que necesitan 2/3, ausentarse o abstenerse también ayuda al gobierno y se cuenta así.
           Hay datos del Senado para todo el período y de Diputados para 2016-2018 y 2024-2025; para 2020-2023, solo del Senado.</dd>
         <dt>Lo que esto NO prueba</dt>
