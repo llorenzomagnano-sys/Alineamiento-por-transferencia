@@ -17,6 +17,18 @@ from .limpieza import mapear_provincia, provincias
 
 VOTOS_VALIDOS = {"AFIRMATIVO", "NEGATIVO", "ABSTENCION", "AUSENTE"}
 CARPETA = RAW / "votaciones"
+# Conteos por provincia de las actas "H" de Diputados (2024-2025), versionados
+# porque votaciones.hcdn.gob.ar bloquea las descargas automatizadas.
+DIPUTADOS_HCDN = REFERENCE / "votaciones_diputados_hcdn.csv"
+
+
+def _diputados_hcdn(ruta=DIPUTADOS_HCDN) -> pd.DataFrame:
+    """Expande los conteos a una fila por legislador (sin nombre)."""
+    if not ruta.exists():
+        return pd.DataFrame(columns=["votacion_id", "legislador", "bloque", "provincia", "voto"])
+    c = pd.read_csv(ruta, dtype={"votacion_id": str})
+    filas = c.loc[c.index.repeat(c["legisladores"]), ["votacion_id", "provincia", "voto"]]
+    return filas.assign(legislador=None, bloque=None).reset_index(drop=True)
 
 
 def cargar_clave(ruta=REFERENCE / "votaciones_clave.yaml") -> list[dict]:
@@ -26,9 +38,14 @@ def cargar_clave(ruta=REFERENCE / "votaciones_clave.yaml") -> list[dict]:
 
 def leer_votos(carpeta=CARPETA) -> pd.DataFrame:
     archivos = sorted(carpeta.glob("*.csv"))
-    if not archivos:
+    partes = [pd.read_csv(a, dtype={"votacion_id": str}) for a in archivos]
+    hcdn = _diputados_hcdn()
+    if partes:
+        hcdn = hcdn[~hcdn["votacion_id"].isin(set(pd.concat(partes)["votacion_id"]))]
+    partes.append(hcdn)
+    df = pd.concat(partes, ignore_index=True)
+    if df.empty:
         return pd.DataFrame(columns=["votacion_id", "legislador", "bloque", "provincia", "voto"])
-    df = pd.concat([pd.read_csv(a, dtype={"votacion_id": str}) for a in archivos], ignore_index=True)
     df["voto"] = (
         df["voto"].str.upper().str.strip().str.normalize("NFKD").str.encode("ascii", "ignore").str.decode("ascii")
     )
