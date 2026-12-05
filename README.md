@@ -1,41 +1,43 @@
 # Transferencias discrecionales y alineamiento político
 
-**¿Los gobiernos le dan más plata a los gobernadores amigos?**
-Este repo es un análisis abierto y reproducible de las transferencias discrecionales a provincias en Argentina durante los gobiernos de **Macri, Alberto Fernández y Milei** (2016-2025).
+**¿Los presidentes le dan más plata a las provincias de gobernadores amigos? ¿Y las provincias no aliadas que reciben plata votan con el gobierno en el Congreso?**
 
-> Todos los gobiernos acusan al anterior de repartir la plata con criterio político. Este repo no busca defender a nadie solo mide. Si no te gusta el resultado, el código está acá para que lo revises.
+Análisis abierto y reproducible de las transferencias discrecionales del gobierno nacional a las provincias durante los gobiernos de **Macri, Alberto Fernández y Milei** (2016-2025).
 
-**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/Alineamiento-por-transferencia/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
+**🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/Alineamiento-por-transferencia/)**
+
+## En pocas palabras
+
+- **En promedio, sí hay premio por ser aliado.** Comparando a cada provincia consigo misma, cuando su gobernador es aliado del presidente recibe un **39% más** de plata discrecional por habitante que cuando no lo es.
+- **Macri** fue la excepción: las provincias aliadas recibieron un 16% menos por habitante que las demás.
+- **Alberto Fernández** le dio a las provincias aliadas el doble de plata por habitante que al resto.
+- **Milei** le dio a sus 5 aliadas (todas por acuerdos de 2025) un 60% más por habitante que al resto.
+- **Plata y votos:** con Macri y con Milei, las provincias no aliadas que recibieron más plata que el promedio no votaron más con el gobierno en las leyes clave que las que recibieron menos. Con Alberto Fernández casi ninguna provincia no aliada recibió más que el promedio, así que no se puede comparar.
+
+Esto muestra asociaciones, no prueba intenciones: una provincia puede recibir más por una emergencia, por pobreza o por una obra grande.
 
 ## Qué mide
 
-La **coparticipación federal** es automática: la reparte una ley, el presidente no decide. Pero hay otra caja, las **transferencias del presupuesto nacional a provincias y municipios**, donde sí hay discrecionalidad: obras, convenios, programas, ATN.
+La **coparticipación** es automática: la reparte una ley, el presidente no decide. Pero hay otra caja, las **transferencias del presupuesto nacional a provincias y municipios** (obras, convenios, programas, ATN), donde el gobierno sí decide a quién y cuánto.
 
-Este proyecto toma el **gasto devengado** de esas transferencias (inciso 5, partidas 7 y 8 del clasificador por objeto del gasto) por provincia y por año. Después lo cruza con el **alineamiento político** de cada gobernador con el presidente de turno.
+El proyecto toma lo que efectivamente se gastó en esas transferencias por provincia y año, saca lo que Nación está obligada a pagar (por ley, fallo judicial o fórmula fija), lo divide por la población y lo cruza con dos cosas:
 
-## Preguntas
+1. Si el gobernador era **aliado del presidente** (mismo espacio o alianza formal).
+2. Cómo **votaron los diputados y senadores** de esa provincia en las leyes clave de cada gobierno.
 
-1. ¿Qué porcentaje de las transferencias se llevan las provincias alineadas, comparado con el porcentaje de la población que vive en ellas?
-2. Comparando a **la misma provincia** cuando está alineada y cuando no lo está, ¿recibe más?
-3. ¿El premio por lealtad crece en **años electorales**?
-4. ¿Cómo le fue a **Córdoba**, que casi nunca estuvo alineada con nadie?
+## Resultados en detalle
 
-## Resultados
-
-Datos 2016-2025, solo transferencias discrecionales (se excluye el 40% que Nación está obligada a pagar por ley, fallo o fórmula):
-
-| Comparando a cada provincia consigo misma | Premio por estar alineado con el presidente |
+| Comparando a cada provincia consigo misma | Premio por ser aliado |
 |---|---|
 | **Modelo principal** | **+39%** de transferencias por habitante (IC 95%: +18% a +64%) |
 | Solo gobernadores del partido del presidente | +42% |
 | Sin Buenos Aires ni CABA | +31% |
+| Sin las provincias donde Nación y la provincia registran montos muy distintos | +47% |
+| Solo 2016-2023 | +37% |
 | Incluyendo transferencias obligatorias | +20% |
 | Premio extra en años electorales | +5% (no significativo) |
 
-Por gobierno (descriptivo, provincias alineadas vs. no alineadas, por habitante):
-**Macri 0,8x**, **Alberto 2,1x**, **Milei 1,6x** (Milei: solo 5 provincias aliadas, todas en 2025).
-
-Detalle en [`data/processed/`](data/processed/) y gráficos en [`output/graficos/`](output/graficos/).
+Detalle en [`data/processed/`](data/processed/), gráficos en [`output/graficos/`](output/graficos/) y metodología completa en [METODOLOGIA.md](METODOLOGIA.md).
 
 ## Cómo correrlo
 
@@ -63,10 +65,10 @@ Salidas:
 
 ### Votaciones
 
-Para la capa "Cómo votaron", poné en `data/raw/votaciones/` los CSV de las actas oficiales
-([Diputados](https://votaciones.hcdn.gob.ar), [Senado](https://www.senado.gob.ar/votaciones/actas)) con las columnas
-`votacion_id, legislador, bloque, provincia, voto`, y completá el `id` de cada ley en
-[`votaciones_clave.yaml`](data/reference/votaciones_clave.yaml). Ese archivo también define qué quería el gobierno en cada votación.
+`a-dedo votos` baja las actas del Senado y las de Diputados 2016-2018 a `data/raw/votaciones/`. Las de Diputados 2024-2025
+ya están versionadas como conteos por provincia en [`votaciones_diputados_hcdn.csv`](data/reference/votaciones_diputados_hcdn.csv)
+(el sitio oficial bloquea las descargas automatizadas). Qué leyes cuentan y qué quería el gobierno en cada una está en
+[`votaciones_clave.yaml`](data/reference/votaciones_clave.yaml).
 
 ### Mapa
 
