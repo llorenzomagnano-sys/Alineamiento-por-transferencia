@@ -49,9 +49,9 @@
       "premio_pct": 0.3915117269295718,
       "ic95_pct": [
         0.17959749536988068,
-        0.6414962678225773
+        0.6414962678225775
       ],
-      "p_valor": 8.876826046501058e-05,
+      "p_valor": 8.876826046501086e-05,
       "n": 240,
       "provincias": 24
     },
@@ -71,15 +71,41 @@
     "sin_amba": {
       "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
       "variable": "alineado",
-      "coef": 0.27287802444054937,
+      "coef": 0.2728780244405493,
       "premio_pct": 0.3137399908810452,
       "ic95_pct": [
-        0.14126299829234723,
+        0.141262998292347,
         0.5122831163566886
       ],
-      "p_valor": 0.0001446559826706065,
+      "p_valor": 0.0001446559826706076,
       "n": 220,
       "provincias": 22
+    },
+    "sin_discrepancia_dnap": {
+      "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+      "variable": "alineado",
+      "coef": 0.3835223555508397,
+      "premio_pct": 0.46744435760899683,
+      "ic95_pct": [
+        0.12169239644744367,
+        0.9197713646794592
+      ],
+      "p_valor": 0.005147174802976817,
+      "n": 120,
+      "provincias": 12
+    },
+    "hasta_2023": {
+      "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
+      "variable": "alineado",
+      "coef": 0.31357928424649595,
+      "premio_pct": 0.36831394420134855,
+      "ic95_pct": [
+        0.11191052928228062,
+        0.6838432594971269
+      ],
+      "p_valor": 0.003056935531984864,
+      "n": 192,
+      "provincias": 24
     },
     "incluyendo_obligatorias": {
       "formula": "log_pc ~ alineado + C(provincia) + C(anio)",
@@ -97,13 +123,13 @@
     "efecto_anio_electoral": {
       "formula": "log_pc ~ alineado + alineado:anio_electoral + C(provincia) + C(anio)",
       "variable": "alineado:anio_electoral",
-      "coef": 0.0534370177259085,
+      "coef": 0.05343701772590853,
       "premio_pct": 0.05489055026952139,
       "ic95_pct": [
-        -0.0809433381484248,
-        0.21080029038258163
+        -0.08094333814842458,
+        0.2108002903825814
       ],
-      "p_valor": 0.44737256560996563,
+      "p_valor": 0.44737256560996475,
       "n": 240,
       "provincias": 24
     },
@@ -127,9 +153,9 @@
       "premio_pct": 1.1355860547148309,
       "ic95_pct": [
         0.28553445400871613,
-        2.547728948742384
+        2.547728948742383
       ],
-      "p_valor": 0.0033910123057720835,
+      "p_valor": 0.003391012305772071,
       "n": 96,
       "provincias": 24
     },

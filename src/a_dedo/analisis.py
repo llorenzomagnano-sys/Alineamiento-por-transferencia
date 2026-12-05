@@ -75,6 +75,22 @@ def _estimar(df: pd.DataFrame, formula: str, variable: str, monto: str = "transf
     }
 
 
+PROVINCIAS_DISCREPANCIA_DNAP = [
+    "Catamarca",
+    "Córdoba",
+    "Jujuy",
+    "Mendoza",
+    "Misiones",
+    "Neuquén",
+    "San Juan",
+    "San Luis",
+    "Santa Cruz",
+    "Santa Fe",
+    "Santiago del Estero",
+    "Tierra del Fuego",
+]
+
+
 def modelos(df: pd.DataFrame) -> dict:
     """Efectos fijos de provincia y año: compara a cada provincia consigo misma
     cuando está alineada vs. cuando no lo está, descontando lo que le pasa a
@@ -88,6 +104,13 @@ def modelos(df: pd.DataFrame) -> dict:
             base.format(x="alineado"),
             "alineado",
         ),
+        # Provincias donde, en 2024, lo medido acá y lo que registra la propia
+        # provincia (serie AIF de la DNAP) difieren en más del doble (ver
+        # METODOLOGIA.md, "Contraste con lo que registran las provincias").
+        "sin_discrepancia_dnap": _estimar(
+            df[~df["provincia"].isin(PROVINCIAS_DISCREPANCIA_DNAP)], base.format(x="alineado"), "alineado"
+        ),
+        "hasta_2023": _estimar(df[df["anio"] <= 2023], base.format(x="alineado"), "alineado"),
         "incluyendo_obligatorias": _estimar(df, base.format(x="alineado"), "alineado", "transferencias_total"),
         "efecto_anio_electoral": _estimar(
             df, base.format(x="alineado + alineado:anio_electoral"), "alineado:anio_electoral"
