@@ -1,9 +1,9 @@
 # Transferencias discrecionales y alineamiento político
 
-**¿El gobierno nacional le da más plata a los gobernadores amigos?**
-Un análisis abierto y reproducible de las transferencias discrecionales a provincias en Argentina durante los gobiernos de **Macri, Alberto Fernández y Milei** (2016-2025).
+**¿Los gobiernos le dan más plata a los gobernadores amigos?**
+Este repo es un análisis abierto y reproducible de las transferencias discrecionales a provincias en Argentina durante los gobiernos de **Macri, Alberto Fernández y Milei** (2016-2025).
 
-> Todos los gobiernos acusan al anterior de repartir la plata con criterio político. Este repo no defiende a nadie: mide. Si no te gusta el resultado, el código está acá para que lo revises.
+> Todos los gobiernos acusan al anterior de repartir la plata con criterio político. Este repo no busca defender a nadie solo mide. Si no te gusta el resultado, el código está acá para que lo revises.
 
 **🗺️ [Ver el mapa interactivo](https://llorenzomagnano-sys.github.io/Alineamiento-por-transferencia/)**: qué provincias recibieron más plata y cómo votaron sus legisladores en las leyes clave.
 
