@@ -28,7 +28,7 @@ def generar(res: dict, destino=OUTPUT) -> str:
     electoral = res["modelos"]["efecto_anio_electoral"]
     a0, a1 = res["anios"]
     tweets = [
-        (f"¿El gobierno nacional reparte plata \"a dedo\" a los gobernadores amigos?\n\n"
+        (f"¿El gobierno nacional les da más transferencias discrecionales a los gobernadores aliados?\n\n"
         f"Analicé todas las transferencias discrecionales a provincias {a0}-{a1}: "
         f"Macri, Alberto y Milei.\n\nLos datos no perdonan a nadie 🧵"),
 

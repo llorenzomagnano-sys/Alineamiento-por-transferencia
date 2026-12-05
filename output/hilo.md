@@ -1,6 +1,6 @@
 **1/9**
 
-¿El gobierno nacional reparte plata "a dedo" a los gobernadores amigos?
+¿El gobierno nacional les da más transferencias discrecionales a los gobernadores aliados?
 
 Analicé todas las transferencias discrecionales a provincias 2016-2025: Macri, Alberto y Milei.
 
