@@ -14,8 +14,20 @@ def _redondear(x, n=3):
     return None if x is None or pd.isna(x) else round(float(x), n)
 
 
+def _resumen(resumen: pd.DataFrame | None, clave: str) -> dict | None:
+    """Plata por habitante de las provincias aliadas dividida por la de las demás."""
+    if resumen is None or resumen.empty:
+        return None
+    fila = resumen[resumen["presidencia"] == clave]
+    if fila.empty:
+        return None
+    r = fila.iloc[0]
+    return {"ratio_per_capita": _redondear(r["ratio_per_capita"]),
+            "provincias_alineadas": int(r["provincias_alineadas_alguna_vez"])}
+
+
 def exportar(df: pd.DataFrame, votos_prov: pd.DataFrame, modelos: dict | None = None,
-             destino=DESTINO) -> dict:
+             destino=DESTINO, resumen: pd.DataFrame | None = None) -> dict:
     presidencias = []
     for clave, g in df.groupby("presidencia", sort=False):
         pc_nacional = g["transferencias"].sum() / g.groupby("anio")["poblacion_censo_2022"].sum().sum()
@@ -52,6 +64,7 @@ def exportar(df: pd.DataFrame, votos_prov: pd.DataFrame, modelos: dict | None = 
             "anios": f"{g['anio'].min()}-{g['anio'].max()}",
             "provincias": provs,
             "modelo": (modelos or {}).get(f"descriptivo_{clave}"),
+            "resumen": _resumen(resumen, clave),
         })
     salida = {
         "generado": datetime.now(UTC).date().isoformat(),

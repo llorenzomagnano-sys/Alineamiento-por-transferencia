@@ -2087,6 +2087,10 @@
     "p_valor": 0.029214663549603854,
     "n": 96,
     "provincias": 24
+   },
+   "resumen": {
+    "ratio_per_capita": 0.837,
+    "provincias_alineadas": 5
    }
   },
   {
@@ -3355,6 +3359,10 @@
     "p_valor": 0.0033910123057720835,
     "n": 96,
     "provincias": 24
+   },
+   "resumen": {
+    "ratio_per_capita": 2.08,
+    "provincias_alineadas": 15
    }
   },
   {
@@ -6207,6 +6215,10 @@
     "p_valor": 0.5904753696432161,
     "n": 48,
     "provincias": 24
+   },
+   "resumen": {
+    "ratio_per_capita": 1.6,
+    "provincias_alineadas": 5
    }
   }
  ]

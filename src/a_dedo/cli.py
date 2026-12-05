@@ -17,7 +17,7 @@ def analizar() -> None:
     votos = votaciones.por_provincia(votaciones.leer_votos(), votaciones.cargar_clave())
     if votos.empty:
         print("Sin votaciones cargadas en data/raw/votaciones/: el mapa sale sin la capa de votos.")
-    mapa.exportar(df, votos, res["modelos"])
+    mapa.exportar(df, votos, res["modelos"], resumen=resumen)
     print(f"Mapa: {mapa.DESTINO}")
     m = res["modelos"]["principal"]
     print(f"\nPremio por alineamiento: {m['premio_pct']:+.1%} (p={m['p_valor']:.3f}, n={m['n']})")
