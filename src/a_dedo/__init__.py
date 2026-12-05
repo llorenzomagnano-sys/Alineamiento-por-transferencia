@@ -1,1 +1,1 @@
-"""¿Reparten a dedo? Transferencias discrecionales y alineamiento político."""
+"""Transferencias discrecionales y alineamiento político."""

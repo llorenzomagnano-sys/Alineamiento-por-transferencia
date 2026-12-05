@@ -154,9 +154,9 @@ function dibujarDetalle() {
 }
 
 async function compartir() {
-  const texto = `${estado.prov} bajo ${presActual().presidente}: ¿a dedo?`;
+  const texto = `${estado.prov} bajo ${presActual().presidente}: transferencias discrecionales y alineamiento político`;
   try {
-    if (navigator.share) await navigator.share({ title: "¿A dedo?", text: texto, url: location.href });
+    if (navigator.share) await navigator.share({ title: "Transferencias discrecionales y alineamiento político", text: texto, url: location.href });
     else { await navigator.clipboard.writeText(location.href); avisar("Link copiado"); }
   } catch { /* el usuario canceló */ }
 }
