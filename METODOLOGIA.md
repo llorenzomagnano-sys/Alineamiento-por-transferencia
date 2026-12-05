@@ -79,6 +79,7 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - Se toman en cuenta los votos afirmativos y negativos. Las abstenciones y ausencias **no cuentan**, salvo en votaciones que necesitan mayoría especial (como insistir sobre un veto), donde ausentarse ayuda al gobierno y se cuenta como "en sintonía".
 - Los legisladores representan a su provincia, pero **no responden necesariamente al gobernador**. Una provincia puede tener un gobernador opositor y legisladores que votan con el gobierno, y al revés.
 - Solo se incluyen leyes en las que el gobierno tuvo una postura explícita.
+- **Cobertura:** el Senado se cubre en todo el período (2016-2025); Diputados, solo en 2016-2018. Los datos abiertos de la Cámara de Diputados llegan hasta 2018 y el sitio de votaciones nominales no admite descargas automatizadas. Por eso, para Fernández y Milei la capa de votaciones refleja solo a los senadores. Sumar Diputados 2019-2025 queda como mejora pendiente (hay que bajar las actas a mano).
 
 ## 7. Qué NO prueba este análisis
 
@@ -95,4 +96,25 @@ Para cada ley clave (`votaciones_clave.yaml`) se calcula qué porcentaje de los 
 - [x] Completar los `id` de `votaciones_clave.yaml` (14 votaciones: Senado 2016-2025, Diputados 2016-2018).
 - [x] Verificar la postura del gobierno en cada votación clave: en las 14, la mayoría del bloque del presidente votó como indica el archivo.
 - [x] Verificar la exclusión de "Transferencias Varias" de Salud: confirmado por actividad (Garrahan, El Cruce, El Calafate y otros hospitales SAMIC).
-- [ ] Contrastar uno o dos totales con los informes de la DNAP (Dirección Nacional de Asuntos Provinciales).
+- [x] Contrastar los totales con la información de la DNAP (ver abajo): coinciden en 2016-2023.
+- [ ] Explicar la diferencia de 2024-2025 con lo que registran las provincias (ver abajo).
+- [ ] Verificar que los ATN quedan dentro de la partida 5.7.
+
+### Contraste con lo que registran las provincias
+
+Se comparó el total de transferencias de este proyecto (partidas 5.7 y 5.8, obligatorias incluidas) con las transferencias corrientes y de capital recibidas que registra cada provincia en su ejecución presupuestaria (esquema ahorro-inversión-financiamiento de la Administración Pública No Financiera, base caja, publicado por la Dirección Nacional de Coordinación Fiscal con las Provincias: `serie_aif-apnf-2025.xlsx`). Son dos mediciones independientes del mismo flujo, una del lado de quien paga (devengado nacional) y otra del lado de quien cobra (caja provincial), así que no tienen por qué coincidir al peso.
+
+| Año | Medido acá / registrado por las provincias (suma de las 24) |
+|---|---|
+| 2016 | 1,00 |
+| 2017 | 0,95 |
+| 2018 | 0,87 |
+| 2019 | 1,04 |
+| 2020 | 1,07 |
+| 2021 | 1,13 |
+| 2022 | 0,98 |
+| 2023 | 0,94 |
+| 2024 | 0,89 |
+| 2025 | 0,76 |
+
+Entre provincias, la correlación entre las dos mediciones es mayor a 0,96 en todos los años controlados. Hasta 2023 el contraste valida la fuente. En 2024-2025, en cambio, algunas provincias registran bastante más de lo que se mide acá: Córdoba (en 2024, unos $169.000 millones registrados contra $30.000 millones medidos), Santa Fe, Jujuy y Misiones. Todavía no está identificado qué explica la diferencia (pueden ser transferencias de organismos que no están en la partida 5.7-5.8, diferencias de imputación entre devengado y caja, o transferencias que no vienen de Nación). Como el resultado del período de Milei sale de esos dos años, conviene resolverlo antes de publicar.
