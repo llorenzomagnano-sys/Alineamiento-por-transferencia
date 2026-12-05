@@ -4,7 +4,8 @@ const CABA = "Ciudad Autónoma de Buenos Aires";
 const CORTO = { [CABA]: "CABA", "Santiago del Estero": "Sgo. del Estero", "Tierra del Fuego": "T. del Fuego" };
 const NS = "http://www.w3.org/2000/svg";
 
-// Plata: cuánto más (azul) o menos (rojo) recibió por habitante que el promedio del país.
+// Plata: cuánto más o menos recibió por habitante que el promedio del país.
+// Los colores son los del oficialismo de cada período (estilos.css, [data-gob]): más color = más plata.
 const PLATA = {
   cortes: [0.5, 0.75, 0.9, 1.1, 1.5, 2],
   colores: ["--div-0", "--div-1", "--div-2", "--div-3", "--div-4", "--div-5", "--div-6"],
@@ -113,7 +114,7 @@ function dibujarMapa() {
 function dibujarLeyenda() {
   const e = estado.capa === "plata" ? PLATA : VOTOS;
   const titulo = estado.capa === "plata"
-    ? "Plata discrecional por habitante, comparada con el promedio del país"
+    ? "Plata discrecional por habitante, comparada con el promedio del país (más color, más plata)"
     : "Qué parte de sus diputados y senadores votó como quería el gobierno";
   $("#leyenda").replaceChildren(
     el("div", { class: "ley-tit" }, titulo),
@@ -253,7 +254,7 @@ function dibujarResumenes() {
     : "";
   $("#por-gobierno").replaceChildren(...estado.datos.presidencias.map((p) => {
     const r = resumenDe(p);
-    return el("article", { class: "tarjeta" + (p.clave === estado.pres ? " activa" : "") },
+    return el("article", { class: "tarjeta" + (p.clave === estado.pres ? " activa" : ""), "data-gob": p.clave },
       el("h3", {}, p.presidente, el("small", {}, p.anios)),
       r.plata && el("p", {}, r.plata),
       r.votos && el("p", {}, r.votos),
@@ -261,12 +262,12 @@ function dibujarResumenes() {
   }));
   const pres = presActual();
   const r = resumenDe(pres);
-  $("#resumen-gobierno").replaceChildren(
+  $("#resumen-gobierno").replaceChildren(...[
     el("h2", {}, `En resumen: ${pres.presidente} (${pres.anios})`),
     r.plata && el("p", {}, r.plata),
     r.votos && el("p", {}, r.votos),
     r.nota && el("p", { class: "pista" }, r.nota),
-  );
+  ].filter(Boolean));
 }
 
 // ---------- Controles ----------
@@ -281,6 +282,7 @@ function dibujarControles() {
 }
 
 function todo() {
+  document.body.dataset.gob = estado.pres;
   escribirHash();
   dibujarControles();
   dibujarMapa();
